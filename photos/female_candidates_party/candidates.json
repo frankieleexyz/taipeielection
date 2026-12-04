@@ -1,0 +1,822 @@
+[
+  {
+    "file": "taipei_01_01.jpg",
+    "name": "汪志冰",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 1,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_01_02.jpg",
+    "name": "林杏兒",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 2,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_01_03.jpg",
+    "name": "陳怡潔",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 3,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_01_04.jpg",
+    "name": "陳慈慧",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 4,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_01_07.jpg",
+    "name": "劉致妤",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 7,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_01_13.jpg",
+    "name": "鍾佩玲",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 13,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_01_15.jpg",
+    "name": "李文",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 15,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_01_16.jpg",
+    "name": "黃瀞瑩",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 16,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "taipei_01_19.jpg",
+    "name": "林延鳳",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 1,
+    "number": 19,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_02_01.jpg",
+    "name": "闕枚莎",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 2,
+    "number": 1,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_02_02.jpg",
+    "name": "游淑慧",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 2,
+    "number": 2,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_02_08.jpg",
+    "name": "高嘉瑜",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 2,
+    "number": 8,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_02_11.jpg",
+    "name": "何孟樺",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 2,
+    "number": 11,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_02_13.jpg",
+    "name": "吳欣岱",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 2,
+    "number": 13,
+    "party": "台灣基進",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_03_01.jpg",
+    "name": "許淑華",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 3,
+    "number": 1,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_03_03.jpg",
+    "name": "秦慧珠",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 3,
+    "number": 3,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_03_10.jpg",
+    "name": "張文潔",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 3,
+    "number": 10,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_03_12.jpg",
+    "name": "李明璇",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 3,
+    "number": 12,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_04_01.jpg",
+    "name": "柳采葳",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 1,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_04_02.jpg",
+    "name": "黃麗香",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 2,
+    "party": "台聯黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_04_05.jpg",
+    "name": "林亮君",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 5,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_04_06.jpg",
+    "name": "李惠暄",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 6,
+    "party": "小民參政歐巴桑聯盟",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_04_08.jpg",
+    "name": "林珍羽",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 8,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "taipei_04_10.jpg",
+    "name": "顏若芳",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 10,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_04_12.jpg",
+    "name": "陳怡君",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 4,
+    "number": 12,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_05_04.jpg",
+    "name": "吳怡萱",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 5,
+    "number": 4,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "taipei_05_06.jpg",
+    "name": "馬郁雯",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 5,
+    "number": 6,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_05_08.jpg",
+    "name": "郭昭巖",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 5,
+    "number": 8,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_05_12.jpg",
+    "name": "洪婉臻",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 5,
+    "number": 12,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_05_14.jpg",
+    "name": "應佳妤",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 5,
+    "number": 14,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_06_03.jpg",
+    "name": "耿葳",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 3,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_06_05.jpg",
+    "name": "王欣儀",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 5,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_06_10.jpg",
+    "name": "簡舒培",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 10,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_06_15.jpg",
+    "name": "苗博雅",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 15,
+    "party": "社會民主黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_06_17.jpg",
+    "name": "鍾沛君",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 17,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "taipei_06_18.jpg",
+    "name": "劉品妡",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 6,
+    "number": 18,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "taipei_07_01.jpg",
+    "name": "林筱薇",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 7,
+    "number": 1,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "taipei_08_03.jpg",
+    "name": "李傅鈺婷",
+    "city": "臺北市",
+    "office": "議員",
+    "district": 8,
+    "number": 3,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_mayor_01.jpg",
+    "name": "蘇巧慧",
+    "city": "新北市",
+    "office": "市長",
+    "district": null,
+    "number": 1,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_01_03.jpg",
+    "name": "鄭宇恩",
+    "city": "新北市",
+    "office": "議員",
+    "district": 1,
+    "number": 3,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_01_05.jpg",
+    "name": "陳家琪",
+    "city": "新北市",
+    "office": "議員",
+    "district": 1,
+    "number": 5,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_02_02.jpg",
+    "name": "戴翎育",
+    "city": "新北市",
+    "office": "議員",
+    "district": 2,
+    "number": 2,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_02_05.jpg",
+    "name": "蔡佩呈",
+    "city": "新北市",
+    "office": "議員",
+    "district": 2,
+    "number": 5,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_02_06.jpg",
+    "name": "蔡淑君",
+    "city": "新北市",
+    "office": "議員",
+    "district": 2,
+    "number": 6,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_03_03.jpg",
+    "name": "蕭夙玲",
+    "city": "新北市",
+    "office": "議員",
+    "district": 3,
+    "number": 3,
+    "party": "親民黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_03_04.jpg",
+    "name": "簡麗花",
+    "city": "新北市",
+    "office": "議員",
+    "district": 3,
+    "number": 4,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_03_06.jpg",
+    "name": "吳奕萱",
+    "city": "新北市",
+    "office": "議員",
+    "district": 3,
+    "number": 6,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_03_09.jpg",
+    "name": "陳岱吟",
+    "city": "新北市",
+    "office": "議員",
+    "district": 3,
+    "number": 9,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_03_10.jpg",
+    "name": "王珮宇",
+    "city": "新北市",
+    "office": "議員",
+    "district": 3,
+    "number": 10,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_04_01.jpg",
+    "name": "黃桂蘭",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 1,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_04_02.jpg",
+    "name": "彭佳芸",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 2,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_04_07.jpg",
+    "name": "李倩萍",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 7,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_04_10.jpg",
+    "name": "李翁月娥",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 10,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_04_13.jpg",
+    "name": "邱婷蔚",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 13,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_04_15.jpg",
+    "name": "顏蔚慈",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 15,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_04_16.jpg",
+    "name": "陳宛毓",
+    "city": "新北市",
+    "office": "議員",
+    "district": 4,
+    "number": 16,
+    "party": "小民參政歐巴桑聯盟",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_05_02.jpg",
+    "name": "山田摩衣",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 2,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_05_03.jpg",
+    "name": "黃淑君",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 3,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_05_04.jpg",
+    "name": "戴瑋姗",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 4,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_05_06.jpg",
+    "name": "林子宇",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 6,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "newtaipei_05_07.jpg",
+    "name": "劉美芳",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 7,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_05_10.jpg",
+    "name": "黃淑珍",
+    "city": "新北市",
+    "office": "議員",
+    "district": 5,
+    "number": 10,
+    "party": "司法改革黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_06_03.jpg",
+    "name": "陳錦錠",
+    "city": "新北市",
+    "office": "議員",
+    "district": 6,
+    "number": 3,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_06_06.jpg",
+    "name": "陳怡君",
+    "city": "新北市",
+    "office": "議員",
+    "district": 6,
+    "number": 6,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "newtaipei_06_08.jpg",
+    "name": "張嘉玲",
+    "city": "新北市",
+    "office": "議員",
+    "district": 6,
+    "number": 8,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_06_09.jpg",
+    "name": "張維倩",
+    "city": "新北市",
+    "office": "議員",
+    "district": 6,
+    "number": 9,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_07_01.jpg",
+    "name": "許昭興",
+    "city": "新北市",
+    "office": "議員",
+    "district": 7,
+    "number": 1,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_08_06.jpg",
+    "name": "高乃芸",
+    "city": "新北市",
+    "office": "議員",
+    "district": 8,
+    "number": 6,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_08_08.jpg",
+    "name": "洪佳君",
+    "city": "新北市",
+    "office": "議員",
+    "district": 8,
+    "number": 8,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_08_11.jpg",
+    "name": "陳膺涵",
+    "city": "新北市",
+    "office": "議員",
+    "district": 8,
+    "number": 11,
+    "party": "愛民黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_08_12.jpg",
+    "name": "吳亞倫",
+    "city": "新北市",
+    "office": "議員",
+    "district": 8,
+    "number": 12,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "newtaipei_09_06.jpg",
+    "name": "陳儀君",
+    "city": "新北市",
+    "office": "議員",
+    "district": 9,
+    "number": 6,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_09_07.jpg",
+    "name": "陳乃瑜",
+    "city": "新北市",
+    "office": "議員",
+    "district": 9,
+    "number": 7,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_10_01.jpg",
+    "name": "林裔綺",
+    "city": "新北市",
+    "office": "議員",
+    "district": 10,
+    "number": 1,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_11_05.jpg",
+    "name": "白珮茹",
+    "city": "新北市",
+    "office": "議員",
+    "district": 11,
+    "number": 5,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_11_06.jpg",
+    "name": "蔡美華",
+    "city": "新北市",
+    "office": "議員",
+    "district": 11,
+    "number": 6,
+    "party": "民主進步黨",
+    "bg_color": "#1B9431"
+  },
+  {
+    "file": "newtaipei_11_07.jpg",
+    "name": "陳語倢",
+    "city": "新北市",
+    "office": "議員",
+    "district": 11,
+    "number": 7,
+    "party": "台灣民眾黨",
+    "bg_color": "#28C8C8"
+  },
+  {
+    "file": "newtaipei_11_08.jpg",
+    "name": "陳竹音",
+    "city": "新北市",
+    "office": "議員",
+    "district": 11,
+    "number": 8,
+    "party": "勞動黨",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_12_03.jpg",
+    "name": "楊春妹",
+    "city": "新北市",
+    "office": "議員",
+    "district": 12,
+    "number": 3,
+    "party": "中國國民黨",
+    "bg_color": "#000095"
+  },
+  {
+    "file": "newtaipei_12_05.jpg",
+    "name": "宋雨蓁",
+    "city": "新北市",
+    "office": "議員",
+    "district": 12,
+    "number": 5,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_13_01.jpg",
+    "name": "羅美菁",
+    "city": "新北市",
+    "office": "議員",
+    "district": 13,
+    "number": 1,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  },
+  {
+    "file": "newtaipei_13_03.jpg",
+    "name": "王珍珍",
+    "city": "新北市",
+    "office": "議員",
+    "district": 13,
+    "number": 3,
+    "party": "無",
+    "bg_color": "#9E9E9E"
+  }
+]
