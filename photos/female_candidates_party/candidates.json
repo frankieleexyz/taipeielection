@@ -7,7 +7,9 @@
     "district": 1,
     "number": 1,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_01_02.jpg",
@@ -17,7 +19,9 @@
     "district": 1,
     "number": 2,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_01_03.jpg",
@@ -27,7 +31,9 @@
     "district": 1,
     "number": 3,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_01_04.jpg",
@@ -37,7 +43,9 @@
     "district": 1,
     "number": 4,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "taipei_01_07.jpg",
@@ -47,7 +55,9 @@
     "district": 1,
     "number": 7,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_01_13.jpg",
@@ -57,7 +67,9 @@
     "district": 1,
     "number": 13,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_01_15.jpg",
@@ -67,7 +79,9 @@
     "district": 1,
     "number": 15,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "",
+    "visual_color": "#ffffff"
   },
   {
     "file": "taipei_01_16.jpg",
@@ -77,7 +91,9 @@
     "district": 1,
     "number": 16,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_01_19.jpg",
@@ -87,7 +103,9 @@
     "district": 1,
     "number": 19,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_02_01.jpg",
@@ -97,7 +115,9 @@
     "district": 2,
     "number": 1,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_02_02.jpg",
@@ -107,7 +127,9 @@
     "district": 2,
     "number": 2,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_02_08.jpg",
@@ -117,7 +139,9 @@
     "district": 2,
     "number": 8,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_02_11.jpg",
@@ -127,7 +151,9 @@
     "district": 2,
     "number": 11,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_02_13.jpg",
@@ -137,7 +163,9 @@
     "district": 2,
     "number": 13,
     "party": "台灣基進",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_03_01.jpg",
@@ -147,7 +175,9 @@
     "district": 3,
     "number": 1,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_03_03.jpg",
@@ -157,7 +187,9 @@
     "district": 3,
     "number": 3,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_03_10.jpg",
@@ -167,7 +199,9 @@
     "district": 3,
     "number": 10,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_03_12.jpg",
@@ -177,7 +211,9 @@
     "district": 3,
     "number": 12,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_04_01.jpg",
@@ -187,7 +223,9 @@
     "district": 4,
     "number": 1,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_04_02.jpg",
@@ -197,7 +235,9 @@
     "district": 4,
     "number": 2,
     "party": "台聯黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "黃",
+    "visual_color": "#f5cf4a"
   },
   {
     "file": "taipei_04_05.jpg",
@@ -207,7 +247,9 @@
     "district": 4,
     "number": 5,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "黃",
+    "visual_color": "#f5cf4a"
   },
   {
     "file": "taipei_04_06.jpg",
@@ -217,7 +259,9 @@
     "district": 4,
     "number": 6,
     "party": "小民參政歐巴桑聯盟",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "taipei_04_08.jpg",
@@ -227,7 +271,9 @@
     "district": 4,
     "number": 8,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "藍綠",
+    "visual_color": "#35b8b4"
   },
   {
     "file": "taipei_04_10.jpg",
@@ -237,7 +283,9 @@
     "district": 4,
     "number": 10,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "綠",
+    "visual_color": "#58ad63"
   },
   {
     "file": "taipei_04_12.jpg",
@@ -247,7 +295,9 @@
     "district": 4,
     "number": 12,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_05_04.jpg",
@@ -257,7 +307,9 @@
     "district": 5,
     "number": 4,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "藍綠",
+    "visual_color": "#35b8b4"
   },
   {
     "file": "taipei_05_06.jpg",
@@ -267,7 +319,9 @@
     "district": 5,
     "number": 6,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "taipei_05_08.jpg",
@@ -277,7 +331,9 @@
     "district": 5,
     "number": 8,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_05_12.jpg",
@@ -287,7 +343,9 @@
     "district": 5,
     "number": 12,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_05_14.jpg",
@@ -297,7 +355,9 @@
     "district": 5,
     "number": 14,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_06_03.jpg",
@@ -307,7 +367,9 @@
     "district": 6,
     "number": 3,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_06_05.jpg",
@@ -317,7 +379,9 @@
     "district": 6,
     "number": 5,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_06_10.jpg",
@@ -327,7 +391,9 @@
     "district": 6,
     "number": 10,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_06_15.jpg",
@@ -337,7 +403,9 @@
     "district": 6,
     "number": 15,
     "party": "社會民主黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紅",
+    "visual_color": "#d5343f"
   },
   {
     "file": "taipei_06_17.jpg",
@@ -347,7 +415,9 @@
     "district": 6,
     "number": 17,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "taipei_06_18.jpg",
@@ -357,7 +427,9 @@
     "district": 6,
     "number": 18,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "taipei_07_01.jpg",
@@ -367,7 +439,9 @@
     "district": 7,
     "number": 1,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紅",
+    "visual_color": "#d5343f"
   },
   {
     "file": "taipei_08_03.jpg",
@@ -377,17 +451,9 @@
     "district": 8,
     "number": 3,
     "party": "中國國民黨",
-    "bg_color": "#000095"
-  },
-  {
-    "file": "newtaipei_mayor_01.jpg",
-    "name": "蘇巧慧",
-    "city": "新北市",
-    "office": "市長",
-    "district": null,
-    "number": 1,
-    "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_01_03.jpg",
@@ -397,7 +463,9 @@
     "district": 1,
     "number": 3,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "綠",
+    "visual_color": "#58ad63"
   },
   {
     "file": "newtaipei_01_05.jpg",
@@ -407,7 +475,9 @@
     "district": 1,
     "number": 5,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "newtaipei_02_02.jpg",
@@ -417,7 +487,9 @@
     "district": 2,
     "number": 2,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_02_05.jpg",
@@ -427,7 +499,9 @@
     "district": 2,
     "number": 5,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "newtaipei_02_06.jpg",
@@ -437,7 +511,9 @@
     "district": 2,
     "number": 6,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_03_03.jpg",
@@ -447,7 +523,9 @@
     "district": 3,
     "number": 3,
     "party": "親民黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_03_04.jpg",
@@ -457,7 +535,9 @@
     "district": 3,
     "number": 4,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "",
+    "visual_color": "#ffffff"
   },
   {
     "file": "newtaipei_03_06.jpg",
@@ -467,7 +547,9 @@
     "district": 3,
     "number": 6,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_03_09.jpg",
@@ -477,7 +559,9 @@
     "district": 3,
     "number": 9,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "綠",
+    "visual_color": "#58ad63"
   },
   {
     "file": "newtaipei_03_10.jpg",
@@ -487,7 +571,9 @@
     "district": 3,
     "number": 10,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_04_01.jpg",
@@ -497,7 +583,9 @@
     "district": 4,
     "number": 1,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_04_02.jpg",
@@ -507,7 +595,9 @@
     "district": 4,
     "number": 2,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_04_07.jpg",
@@ -517,7 +607,9 @@
     "district": 4,
     "number": 7,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "綠",
+    "visual_color": "#58ad63"
   },
   {
     "file": "newtaipei_04_10.jpg",
@@ -527,7 +619,9 @@
     "district": 4,
     "number": 10,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "newtaipei_04_13.jpg",
@@ -537,7 +631,9 @@
     "district": 4,
     "number": 13,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_04_15.jpg",
@@ -547,7 +643,9 @@
     "district": 4,
     "number": 15,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "紅",
+    "visual_color": "#d5343f"
   },
   {
     "file": "newtaipei_04_16.jpg",
@@ -557,7 +655,9 @@
     "district": 4,
     "number": 16,
     "party": "小民參政歐巴桑聯盟",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_05_02.jpg",
@@ -567,7 +667,9 @@
     "district": 5,
     "number": 2,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_05_03.jpg",
@@ -577,7 +679,9 @@
     "district": 5,
     "number": 3,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "黃綠",
+    "visual_color": "#b4d04a"
   },
   {
     "file": "newtaipei_05_04.jpg",
@@ -587,7 +691,9 @@
     "district": 5,
     "number": 4,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "",
+    "visual_color": "#ffffff"
   },
   {
     "file": "newtaipei_05_06.jpg",
@@ -597,7 +703,9 @@
     "district": 5,
     "number": 6,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "藍綠",
+    "visual_color": "#35b8b4"
   },
   {
     "file": "newtaipei_05_07.jpg",
@@ -607,7 +715,9 @@
     "district": 5,
     "number": 7,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "newtaipei_05_10.jpg",
@@ -617,7 +727,9 @@
     "district": 5,
     "number": 10,
     "party": "司法改革黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紫",
+    "visual_color": "#a27acb"
   },
   {
     "file": "newtaipei_06_03.jpg",
@@ -627,7 +739,9 @@
     "district": 6,
     "number": 3,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_06_06.jpg",
@@ -637,7 +751,9 @@
     "district": 6,
     "number": 6,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_06_08.jpg",
@@ -647,7 +763,9 @@
     "district": 6,
     "number": 8,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_06_09.jpg",
@@ -657,7 +775,9 @@
     "district": 6,
     "number": 9,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_07_01.jpg",
@@ -667,7 +787,9 @@
     "district": 7,
     "number": 1,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "綠",
+    "visual_color": "#58ad63"
   },
   {
     "file": "newtaipei_08_06.jpg",
@@ -677,7 +799,9 @@
     "district": 8,
     "number": 6,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_08_08.jpg",
@@ -687,7 +811,9 @@
     "district": 8,
     "number": 8,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_08_11.jpg",
@@ -697,7 +823,9 @@
     "district": 8,
     "number": 11,
     "party": "愛民黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "",
+    "visual_color": "#ffffff"
   },
   {
     "file": "newtaipei_08_12.jpg",
@@ -707,7 +835,9 @@
     "district": 8,
     "number": 12,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "藍綠",
+    "visual_color": "#35b8b4"
   },
   {
     "file": "newtaipei_09_06.jpg",
@@ -717,7 +847,9 @@
     "district": 9,
     "number": 6,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_09_07.jpg",
@@ -727,7 +859,9 @@
     "district": 9,
     "number": 7,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_10_01.jpg",
@@ -737,7 +871,9 @@
     "district": 10,
     "number": 1,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "",
+    "visual_color": "#ffffff"
   },
   {
     "file": "newtaipei_11_05.jpg",
@@ -747,7 +883,9 @@
     "district": 11,
     "number": 5,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   },
   {
     "file": "newtaipei_11_06.jpg",
@@ -757,7 +895,9 @@
     "district": 11,
     "number": 6,
     "party": "民主進步黨",
-    "bg_color": "#1B9431"
+    "bg_color": "#1B9431",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_11_07.jpg",
@@ -767,7 +907,9 @@
     "district": 11,
     "number": 7,
     "party": "台灣民眾黨",
-    "bg_color": "#28C8C8"
+    "bg_color": "#28C8C8",
+    "visual": "藍綠",
+    "visual_color": "#35b8b4"
   },
   {
     "file": "newtaipei_11_08.jpg",
@@ -777,7 +919,9 @@
     "district": 11,
     "number": 8,
     "party": "勞動黨",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "紅",
+    "visual_color": "#d5343f"
   },
   {
     "file": "newtaipei_12_03.jpg",
@@ -787,7 +931,9 @@
     "district": 12,
     "number": 3,
     "party": "中國國民黨",
-    "bg_color": "#000095"
+    "bg_color": "#000095",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_12_05.jpg",
@@ -797,7 +943,9 @@
     "district": 12,
     "number": 5,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "黃",
+    "visual_color": "#f5cf4a"
   },
   {
     "file": "newtaipei_13_01.jpg",
@@ -807,7 +955,9 @@
     "district": 13,
     "number": 1,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "粉",
+    "visual_color": "#f29bbd"
   },
   {
     "file": "newtaipei_13_03.jpg",
@@ -817,6 +967,8 @@
     "district": 13,
     "number": 3,
     "party": "無",
-    "bg_color": "#9E9E9E"
+    "bg_color": "#9E9E9E",
+    "visual": "藍",
+    "visual_color": "#4b82d4"
   }
 ]

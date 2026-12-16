@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>九合一大選女性參選人形象報導</title>
+  <title>2026 九合一大選・雙北女性議員參選人的形象戰</title>
+<meta name="claude:search" content="2026 九合一大選雙北女性議員參選人形象戰的捲動式專題報導。往下捲動可看到候選人照片層層疊上的首頁、宣傳車前進的水墨風動畫、性別比例地圖、主色調照片牆、可翻面看標語的人名分類與長條圖。">
   <meta name="description" content="整理雙北女性議員參選人的宣傳標語、視覺文宣與政見，並於選後對照當選結果。">
+  <link rel="stylesheet" href="ink/iansui.css">
   <style>
     :root {
       --cream: #f4eee0;
@@ -41,6 +43,9 @@
     .dp.l4 { box-shadow: 0 24px 60px rgba(0,0,0,.7); }
     .dp.on { opacity: 1; transform: none; }
     .depth-wall.static .dp { transition: none; }
+    @media (prefers-reduced-motion: reduce) { .dp { transform: none; transition: opacity .9s ease; } .scroll-cue i { animation: none; } .nm-box.open { animation: none; } }
+    #hero { background: #0b0b10; }
+    #hero .depth-wall { transform: scale(1.14); }   /* 放大補滿版面邊緣 */
     .hero-shade { position: absolute; z-index: 3; inset: 0; background: rgba(12,10,18,.7); opacity: 0; transition: opacity 1.4s ease; pointer-events: none; }
     .hero-title { position: absolute; z-index: 4; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
       padding: 0 6vw; text-align: center; color: #fff; pointer-events: none;
@@ -78,32 +83,17 @@
     .hw { position: relative; background: #000; }
     .hw-stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
     .hw-pg { position: absolute; z-index: 3; left: 24px; top: 20px; font: 600 13px/1 system-ui, sans-serif; letter-spacing: .1em; color: #fff; opacity: .3; }
-    .hw-world { --spot: 0; position: absolute; left: 0; top: 0; width: 100%; height: 100%; transform-origin: 0 0; will-change: transform; }
-    .hw-world img { --hl: 0; position: absolute; left: 0; top: 0; aspect-ratio: 240 / 296; object-fit: cover; background: #1a1a1a;
-      filter: grayscale(calc(var(--spot) * (1 - var(--hl)))) brightness(calc(1 - .5 * var(--spot) * (1 - var(--hl))));
-      outline: 3px solid color-mix(in srgb, var(--frame, var(--purple)) calc(var(--hl) * 100%), transparent); outline-offset: -1px;
-      transition: filter .35s ease, outline-color .35s ease; }
-    .hw-world img.hw-alt { --hl: 1; filter: none; opacity: 0; transition: opacity .35s ease; pointer-events: none; }
-    .hw-tag { position: absolute; left: 0; top: 0; white-space: nowrap; color: #fff; background: var(--frame, var(--purple)); padding: .25em .6em; line-height: 1.3;
-      font-family: var(--sans); font-weight: 700; letter-spacing: .04em; opacity: 0; transition: opacity .35s ease; pointer-events: none; }
-    .hw-tag small { font-weight: 500; opacity: .9; margin-left: .5em; }
-    .hw-dim { position: absolute; inset: 0; z-index: 1; background: #000; opacity: 0; pointer-events: none; }
-    .hw-steps { position: relative; z-index: 2; margin-top: -100vh; pointer-events: none; }
-    .hw-step { height: 100vh; display: flex; align-items: flex-start; }
-    .hw-card { position: relative; pointer-events: auto; display: flex; align-items: center; justify-content: center; text-align: center;
-      padding: 4% 6%; color: #fff; font-family: var(--serif); font-size: clamp(15px, 1.4vw, 20px); line-height: 1.85;
-      background: rgba(28,30,52,.3); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
-      text-shadow: 0 1px 10px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.6); }
-    .hw-tail { height: 60vh; }
-    .hw-more { padding: 10vh 7vw 40vh; }
+    .hw-intro { padding: 16vh 7vw 18vh; }
+    .hw-intro .hw-more-item + .hw-more-item { margin-top: 10vh; }
+    .hw-wall { position: relative; }
+    .hw-world { position: absolute; inset: 0; }
+    .hw-world img { --off: 0; position: absolute; left: 0; top: 0; aspect-ratio: 240 / 296; object-fit: cover; background: #1a1a1a;
+      transform: translate(var(--x), var(--y)); filter: grayscale(var(--off)); }
+    .hw-steps { position: relative; z-index: 2; margin-top: -100vh; padding: 0 7vw 45vh; pointer-events: none; }
+    .hw-gap { height: 400vh; }   /* 100vh 彩色牆進場＋停留、其他顏色轉黑白、再停留 */
     .hw-more-item { pointer-events: auto; max-width: 820px; margin: 0 auto; color: #f3efe6; }
-    .hw-more-item:last-child { margin-bottom: 60vh; }
     .cmp-h { position: relative; margin: 0 0 1.4em; padding-left: 4px; font-family: var(--sans); font-weight: 800; font-size: clamp(26px, 3vw, 44px); line-height: 1.3; color: #fff; letter-spacing: .04em; }
     .cmp-h::before { content: ""; position: absolute; z-index: -1; left: -14px; top: -16px; width: 1.25em; height: 1.25em; background: var(--frame, var(--purple)); opacity: .55; }
-    .cmp-col { margin: 2.4em 0 0; }
-    .cmp-img { position: relative; aspect-ratio: 16 / 9; }
-    .cmp-img img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; border: 3px solid var(--frame, var(--purple)); }
-    .cmp-col figcaption { margin-top: 22px; font: 400 clamp(12px, 1vw, 15px)/1.6 var(--sans); color: rgba(255,255,255,.55); }
     .hw-more-item .cmp-p { margin: 1.6em 0 0; font-family: var(--sans); font-size: clamp(16px, 1.45vw, 22px); line-height: 2.1; letter-spacing: .06em; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 
     .names-sec { position: relative; height: 100vh; min-height: 560px; background: #000; overflow: hidden; }
@@ -123,8 +113,10 @@
     .nm-box { position: absolute; z-index: 5; left: 0; top: 0; width: 300px; padding: 18px 20px 20px; color: #eee;
       background: rgba(22,22,26,.98); border: 1px solid rgba(255,255,255,.14); border-top: 4px solid var(--acc, #fff); border-radius: 4px;
       box-shadow: 0 18px 50px rgba(0,0,0,.6); backdrop-filter: blur(6px);
-      opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .25s ease, transform .25s ease; }
-    .nm-box.open { opacity: 1; pointer-events: auto; transform: none; }
+      opacity: 0; pointer-events: none; transform: perspective(900px) rotateY(-90deg); }
+    .nm-box.open { opacity: 1; pointer-events: auto; transform: none; animation: nmFlip .5s cubic-bezier(.2,.8,.3,1); }
+    @keyframes nmFlip { from { transform: perspective(900px) rotateY(-90deg); } }
+    .nm-box-slogan p { margin: 0 0 .45em; padding-left: 1em; text-indent: -1em; line-height: 1.6; } .nm-box-slogan p:last-child { margin: 0; } .nm-box-slogan .none { padding: 0; text-indent: 0; font-weight: 400; opacity: .6; }
     .nm-box-x { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: #888; font-size: 22px; line-height: 1; cursor: pointer; }
     .nm-box-x:hover { color: #fff; }
     .nm-box-name { font-family: var(--serif); font-size: 24px; font-weight: 700; color: var(--acc, #fff); letter-spacing: .06em; }
@@ -214,82 +206,40 @@
   <main id="top">
     <div class="hero-pin" id="heroPin">
       <section class="hero" id="hero">
-        <div class="depth-wall" id="depthWall" aria-label="雙北女性參選人看板相片"></div>
+        <div class="depth-wall" id="depthWall" role="img" aria-label="雙北女性參選人看板相片"></div>
         <div class="hero-shade"></div>
         <div class="hero-title">
           <div class="hero-eyebrow"></div>
-          <h1>題題題題<br>題題題</h1>
+          <h1>2026 九合一大選・雙北女性議員參選人的形象戰</h1>
         </div>
         <div class="scroll-cue">SCROLL<i></i></div>
       </section>
       <div class="hero-steps">
         <div class="hq-step" data-q="0"></div>
-        <div class="hq-step" data-q="1"><blockquote class="hq">引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言<cite></cite></blockquote></div>
-        <div class="hq-step" data-q="2"><blockquote class="hq">引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言引言<cite></cite></blockquote></div>
       </div>
     </div>
-    <section class="txt-sec" id="intro">
-      <span class="txt-pg">01</span>
-      <div class="txt-col">
-        <h2 class="txt-h rv">小題小題小題小題小題</h2>
-        <p class="txt-p txt-drop rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文。</p>
-        <p class="txt-p rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文內文內文內文內文。</p>
-        <p class="txt-p rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文。</p>
-      </div>
-    </section>
     <section class="hw" id="heads">
-      <div class="hw-stage"><span class="hw-pg">02</span><div class="hw-world" id="hwWorld"></div><div class="hw-dim"></div></div>
-      <div class="hw-steps">
-        <div class="hw-step" data-step="0"></div>
-        <div class="hw-step" data-step="2"><div class="hw-card">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文</div></div>
-        <div class="hw-tail"></div>
-        <div class="hw-more">
+      <div class="hw-intro">
+        <div class="hw-more-item"><h2 class="txt-h">性別比例分析</h2><p class="cmp-p">2026 年九合一大選中，雙北共有 207 位市議員候選人，其中 81 位是女性，在總參選人數中，佔不到四成。</p><p class="cmp-p">若以黨派區分，民進黨與民眾黨的女性比例均達五成，國民黨約三成三，無黨籍則不到三成。</p></div>
+        <div class="hw-more-item info-item"><div id="info"><div class="info-grid">
+          <figure class="info-fig wide rv map-fig"><figcaption><b>雙北選區地圖</b><span>彩虹色由青到紅，女性候選人比例越高・滑鼠移到選區看詳情</span></figcaption>
+            <div class="map-wrap"><div class="info-chart map-svg" id="chMap"></div>
+              <div class="map-side"><div class="map-scale" id="mapScale"></div><div class="map-ind"><p>原住民選區<small>（以全市為範圍）</small></p><div id="mapInd"></div></div></div></div></figure>
+          <figure class="info-fig wide rv"><figcaption><b>雙北參選比例</b><span>滑鼠移到色塊看各市人數及各黨女性比例</span></figcaption><div class="info-legend" id="cityLegend"></div><div class="info-chart" id="chCity"></div></figure>
+        </div>
+      </div><div class="info-tip" id="infoTip"></div></div>
+      </div>
+      <div class="hw-wall" id="hwWall">
+        <div class="hw-stage"><div class="hw-world" id="hwWorld"></div></div>
+        <div class="hw-steps">
+          <div class="hw-gap"></div>
           <div class="hw-more-item cmp">
-            <h3 class="cmp-h">小題小題小題小題</h3>
-            <figure class="cmp-col">
-              <div class="cmp-img"><img src="photos/compare/DSCF6374.webp" alt="陳怡君競選宣傳車" loading="lazy"></div>
-              <figcaption>圖說圖說圖說</figcaption>
-            </figure>
-            <p class="cmp-p">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文。</p>
-            <figure class="cmp-col">
-              <div class="cmp-img"><img src="photos/compare/DSCF6383.webp" alt="陳怡君競選看板" loading="lazy"></div>
-              <figcaption>圖說圖說圖說</figcaption>
-            </figure>
-            <p class="cmp-p">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文。</p>
-          </div>
-          <div class="hw-pan" data-focus="taipei_06_15.jpg"></div>
-          <div class="hw-more-item cmp">
-            <h3 class="cmp-h">小題小題小題小題</h3>
-            <figure class="cmp-col">
-              <div class="cmp-img"><img src="photos/compare/DSCF6508.webp" alt="苗博雅競選看板" loading="lazy"></div>
-              <figcaption>圖說圖說圖說</figcaption>
-            </figure>
-            <p class="cmp-p">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文。</p>
-          </div>
-          <div class="hw-pan" data-focus="taipei_01_16.jpg"></div>
-          <div class="hw-more-item cmp">
-            <h3 class="cmp-h">小題小題小題小題</h3>
-            <figure class="cmp-col">
-              <div class="cmp-img"><img src="photos/compare/DSCF6279.webp" alt="黃瀞瑩競選看板" loading="lazy"></div>
-              <figcaption>圖說圖說圖說</figcaption>
-            </figure>
-            <p class="cmp-p">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文。</p>
-            <figure class="cmp-col">
-              <div class="cmp-img"><img src="photos/compare/DSCF6287.webp" alt="黃瀞瑩競選宣傳車" loading="lazy"></div>
-              <figcaption>圖說圖說圖說</figcaption>
-            </figure>
-            <p class="cmp-p">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文。</p>
+            <h2 class="txt-h">個案視覺印象</h2>
+            <p class="cmp-p">蒐集雙北女性參選人的看板、文宣、小物等傳遞競選理念的載體，將主視覺色調、標語用字等要素，傳遞出的訊息與意涵逐一分類、詮釋，並從「家庭角色」、「與選民的關係」、「社經地位或專業身分」、「強調能力與做事風格」、「強調的議題」、「是否強調自身性別」六個面向進行競選標語類型分析。</p>
+            <p class="cmp-p">在主視覺色調上，有將近一半的候選人選擇「粉色」。當黨色不再是候選人的第一選擇時，「粉色」成為橫跨不同政黨最受女性候選人青睞的色調。由此可見，女性候選人仍傾向營造柔和且符合女性刻板印象的形象。</p>
+            <figure class="bar-fig"><figcaption>81 位女性候選人的看板主視覺色</figcaption><div class="bar-row"><span>粉</span><div class="bar-tr"><i style="width:92.5%;background:#f29bbd"></i><b>37 人</b></div></div><div class="bar-row"><span>藍</span><div class="bar-tr"><i style="width:32.5%;background:#4b82d4"></i><b>13 人</b></div></div><div class="bar-row"><span>紫</span><div class="bar-tr"><i style="width:20.0%;background:#a27acb"></i><b>8 人</b></div></div><div class="bar-row"><span>綠</span><div class="bar-tr"><i style="width:12.5%;background:#58ad63"></i><b>5 人</b></div></div><div class="bar-row"><span>藍綠</span><div class="bar-tr"><i style="width:12.5%;background:#35b8b4"></i><b>5 人</b></div></div><div class="bar-row"><span>紅</span><div class="bar-tr"><i style="width:10.0%;background:#d5343f"></i><b>4 人</b></div></div><div class="bar-row"><span>黃</span><div class="bar-tr"><i style="width:7.5%;background:#f5cf4a"></i><b>3 人</b></div></div><div class="bar-row"><span>黃綠</span><div class="bar-tr"><i style="width:2.5%;background:#b4d04a"></i><b>1 人</b></div></div><div class="bar-row"><span>未蒐集到</span><div class="bar-tr"><i style="width:12.5%;background:#fff"></i><b>5 人</b></div></div></figure>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="txt-sec">
-      <span class="txt-pg">03</span>
-      <div class="txt-col">
-        <h2 class="txt-h rv">小題小題小題小題小題</h2>
-        <p class="txt-p txt-drop rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文。</p>
-        <p class="txt-p rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文內文內文內文內文。</p>
-        <p class="txt-p rv">內文內文內文內文內文內文內文，內文內文內文內文內文。內文內文內文內文內文內文內文內文，內文內文內文內文內文內文。內文內文。</p>
       </div>
     </section>
     <section class="names-sec" id="names"><span class="txt-pg">04</span>
@@ -305,36 +255,83 @@
             <div class="nm-box-meta"></div>
           </div>
         </div>
-        <div class="nm-box-slogan">「標語標語標語標語」</div>
-        <p class="nm-box-txt">內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文內文</p>
+        <div class="nm-box-slogan"></div>
+        
       </div>
     </section>
-    <section class="info-sec" id="info">
-      <span class="txt-pg">06</span>
-      <div class="info-wrap">
-        <h2 class="txt-h rv">田田田田田田田田</h2>
-        <p class="info-lede rv">田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田田。</p>
-        <div class="info-grid">
-          <figure class="info-fig wide rv map-fig"><figcaption><b>雙北選區地圖</b><span>彩虹色由青到紅，女性候選人比例越高・滑鼠移到選區看詳情</span></figcaption>
-            <div class="map-wrap"><div class="info-chart map-svg" id="chMap"></div>
-              <div class="map-side"><div class="map-scale" id="mapScale"></div><div class="map-ind"><p>原住民選區<small>（以全市為範圍）</small></p><div id="mapInd"></div></div></div></div></figure>
-          <figure class="info-fig wide rv"><figcaption><b>雙北參選比例</b><span>滑鼠移到色塊看各市人數及各黨女性比例</span></figcaption><div class="info-legend" id="cityLegend"></div><div class="info-chart" id="chCity"></div></figure>
-        </div>
-      </div>
-      <div class="info-tip" id="infoTip"></div>
-    </section>
-    <section class="wall-sec" id="wall">
-      <span class="txt-pg">10</span>
-      <div class="wall-head"><h2 class="txt-h rv">小題小題小題小題小題</h2></div>
-      <div class="wall" id="photoWall"></div>
-    </section>
+    <section class="txt-sec" id="extra"><div class="txt-col">
+<h2 class="txt-h rv">家庭角色</h2>
+<p class="txt-p txt-drop rv">女性候選人約兩成在競選標語裡會提到家庭角色，而男性候選人只有一成左右。</p>
+<p class="txt-p rv">「女兒」通常用以連結自身與地方的關係，將自己定位為某個地方的女兒，強調自己不是外來的政治人物，而是從地方生活中成長、理解地方需求的一分子。如：何孟樺「雲林女兒」、洪婉臻「菜市場的女兒」、陳宛毓「三蘆的女兒」、王珮宇「咱新莊a查某囝」，從政如同長大後的回報、對於家鄉的孝順。</p>
+<p class="txt-p rv">「家庭中的女性長輩」將女性身分與家庭照顧角色連結，如：闕枚莎是「牛奶阿姨」、陳宛毓「三個孩子的媽媽」、陳乃瑜「美人瑜媽媽」、洪婉臻「茶碗臻姊姊」。透過母親、阿姨等社會角色，建立親切、溫暖、關懷下一代的形象，加強對兒少、家庭、教育及社會福利議題的關注的力道。這樣的策略運用了傳統的性別角色印象，將生活經驗轉換成一種政治資歷，暗示擁有家庭內的照顧經驗，也進而懂得照顧鄰里與城市。</p>
+<p class="txt-p rv">至於男性候選人強調家庭角色的數量則較少，且方向也有所不同。其中僅幾位以父親形象出現：林聖峰「峰爸」、劉財鑫「鑫爸」、王威元「孩子們的超人把拔」。因此，從比例上可以看出，相對於女性，男性的照顧經驗較不會被強調。</p>
+<p class="txt-p rv">而以兒子形象出現的候選人，則會在地出身或地方經歷，如：「道地三重囡仔」、「北投士林在地青年」、「雲林出生 新莊深耕」。雖然同樣是強調與地方的連結，但女性會以「女兒」自稱，男性則說自己是「囡仔」、「在地青年」，不完全綁在單一性別的家庭角色上。</p>
+<p class="txt-p rv">此外，可以看見「家族政治傳承」在不同性別間的宣傳策略上也有所不同。男性會把長輩的名字直接寫上看板：紀建漢標明自己是「紀政的姪子」；林揚庭寫「林瑞圖唯一傳承」。然而，在女性候選人中，雖也有政治家族出身，如：陳怡潔是前議員陳政忠的女兒；應佳妤是議員應曉薇的女兒，但她們的標語都沒有點出父母，應佳妤只用「最資深的新人」帶過。</p>
+<p class="txt-p rv">臺大政治系教授黃長玲研究指出女性區域立委超過六成來自政治家族，比例是男性的兩倍（<a href="https://www.cna.com.tw/project/20221024-women-in-election/" target="_blank" rel="noopener">資料來源</a>）。學者姜貞吟則提出問題：父系文化下，兒子繼承家族政治資源常被視為理所當然，那麼女兒要接手，是不是得走不同的路？（<a href="https://www.thenewslens.com/article/147980" target="_blank" rel="noopener">資料來源</a>）。呼應了為何在宣傳策略上，男性直接寫「唯一傳承」，女性卻只說自己是「最資深的新人」。</p>
+</div></section>
+    <section class="txt-sec" id="voters"><div class="txt-col">
+<h2 class="txt-h rv">與選民的關係</h2>
+<p class="txt-p txt-drop rv">大約兩成五的女性候選人在宣傳策略裡經營和選民的關係，男性則約兩成。比例差距不大，但不同性別之間描繪的「關係」不太相同。</p>
+<p class="txt-p rv">女性候選人最常建構出與選民關係的第一種是「並肩」。林杏兒「杏福同行」、王珮宇「宇你同行」、林珍羽「我們零距離」、鍾佩玲「市政玲距離」、高嘉瑜「和你站同邊」，把自己放在和選民同一個高度，營造親近感。</p>
+<p class="txt-p rv">再來是「守護」。劉致妤「你看我長大 換我守護你」、黃桂蘭「父母安心 孩子放心」、林延鳳「為你挺身而出」、陳宛毓「一路為你拼到底」。這類標語常和前面所述之的家庭角色疊在一起，讓照顧者的形象延伸成對選民的保護。</p>
+<p class="txt-p rv">第三種是「隨時找得到」的服務者：蔡佩呈「有事找佩呈」、柳采葳「葳您發聲」、陳怡潔「for you forever 事事有潔」。以及，把選民稱為鄉親、家鄰，強調基層草根形象，例如蕭夙玲「顏色放兩旁，鄉親擺中央」、張嘉玲「勤做事 愛家鄰」。</p>
+<p class="txt-p rv">男性候選人較常出現的則是「託付」。陳重文「您的一份託付」、陳俊維「您放心交給我」、張柏詠「你是伯樂，我是柏詠」。這些標語裡，傾向建構的關係是：選民把事情交出去，候選人為被信任的代理人；與「同行」相比，更有站在前方的意象。</p>
+<p class="txt-p rv">在與選民的關係的建構中，從「陪你一起走」到「放心交給我」，在比例上女性候選人更傾向用陪伴和照顧拉近距離，男性則更常希望贏得選民的一份信任。不過也還是有例外，如：林秉宥自稱「您的新莊好朋友」，張斯綱說「我們。一起。」。</p>
+</div></section>
+    <section class="txt-sec" id="career"><div class="txt-col">
+<h2 class="txt-h rv">社經地位、專業身份</h2>
+<p class="txt-p txt-drop rv">在選舉看板上，很容易看到「律師」、「醫師」、「碩士」、「博士」等字眼。社經地位與專業身分是讓選民留下第一印象的「利器」，頂大學歷或專業資格也成為了候選人的政治資本。綜觀207名雙北市議員候選人的宣傳標語，男女雙方強調社經地位專業身分的比例，分別為12.7%與13.6%，相差不足一個百分點。然而，這些看來冷冰冰的個人履歷，經過文宣的包裝詮釋，會替候選人呈現截然不同的形象。</p>
+<p class="txt-p rv">有標示學歷與專業的男性候選人中，學歷以理工背景為首，而職業則以律師最多。此外，還有消防員、軍人、機師等以男性為多數的職業。其中，消防出身的彭一書所宣傳的形象，則最貼近典型男性角色，他以標語「永不懈怠的使命」、「為民衝第一，為您衝第一」，沿用消防員站在第一線救災的英勇形象，回應社會對男性勇敢的傳統期待。</p>
+<p class="txt-p rv">比較之下，有標示學歷與專業的女性候選人裡，甚少提及理工背景，較多的是教育與政治政策領域，而最多的職業是律師。最鮮明的女性形象當數高乃芸，她以「民主之花」自稱，並打著「新女力」的口號，直白地強調女性特質。另外，蔡美華則以名字創了一個語帶雙關的標語「挺美的」，結合了名稱的「美」與外貌的「美」。</p>
+<p class="txt-p rv">同為律師，但藉文宣包裝卻能產生不同效果。新北候選人張維倩以「婦幼律師 為您發聲」為標語，而男性候選人蕭告亮出「票投蕭告，為你吠叫」。雖然職業一樣，但前者把職業扣連到婦女與幼童的議題，而後者則打破律師斯文的印象，凸顯自己敢於發聲的作風。</p>
+</div></section>
+    <section class="txt-sec" id="style"><div class="txt-col">
+<h2 class="txt-h rv">做事的風格、能力</h2>
+<p class="txt-p txt-drop rv">在社經地位與專業身分之外，做事風格跟個性也是形象工程的重要一環，是選民投票的重要判準。統計顯示，男女各有約五成候選人，在文宣提及風格與個性的論述，女性為54.3%，男性為47.6%。</p>
+<p class="txt-p rv">標語中，有些字眼是集中於單一性別。例如3名女性提「戰力」的表述，包括劉致妤的「八年服務資歷 社福即戰力」、林延鳳的「議會新女力 議會即戰力」，以及馬郁雯的「馬上有改變 年輕有戰力」。「戰力」帶有競爭的意味，與女性典型形象不同，「即戰力」意在凸顯自己當下已有足夠的能力在議會占一席位，傳達巾幗不讓鬚眉的訊息。另一方面，有9名男性以「年輕」為賣點，其作用應在於把自己與資深政客區隔，塑造有活力的新世代形象，並無明顯的性別意涵。</p>
+<p class="txt-p rv">男女用字有「異」，也有「同」。其中一例，男女候選人的風格描述也有提到「守護」，但細看之下，雙方守護的對象並不相同。女性偏向守護家庭、下一代、婦幼；男性守護的則以國家、地區、族人安全為目標。由此可見，女性偏向「保家」，男性的守護範圍則更廣大。</p>
+<p class="txt-p rv">進一步來說，性別化的用字不一定二元對立，互相借用也很常見。例如男性候選人鍾小平的「支持最有愛心的小平叔」、王欣儀的「俠女仁心」。「叔」是男性長輩的稱呼，配上「愛心」二字，可保留男性身分的同時，亦展現出鐵漢柔情的一面。另外，「俠」多指武俠世界中走江湖的英雄形象，冠上「女」字則可起著剛柔並濟的形象。</p>
+</div></section>
+    <section class="txt-sec rainy" id="topics"><div class="txt-col">
+<h2 class="txt-h rv">強調的議題</h2>
+<p class="txt-p txt-drop rv">分析雙北女性議員候選人所強調的議題，其中 1 成 7 的參選人，會在標語中透露出對兒少、婦幼、教育、家庭、下一代等領域的關切。例如「瑩向新未來 下一代更有解」、「創造讓孩子幸福的世界」、「用欣守護下一岱」、「三個孩子的媽媽  為了孩子挺身衝 一路為你拼到底」、「守護婦幼 教育優先」等用語，採用的均是「關心下一代」的論述；而在當選率的表現上，採用此論述策略的參選人，有七成成功前進議會。</p>
+<figure class="bar-fig rv"><figcaption>強調兒少、婦幼、教育、家庭、下一代相關政策的比例</figcaption><div class="bar-row"><span>女</span><div class="bar-tr"><i class="f" style="width:86.0%"></i><b>17.2%</b></div></div><div class="bar-row"><span>男</span><div class="bar-tr"><i class="m" style="width:23.5%"></i><b>4.7%</b></div></div></figure>
+<figure class="bar-fig rv"><figcaption>女性參選人關注議題類型比例</figcaption><div class="bar-row"><span>世代福祉<small>兒少、婦幼、教育、家庭、下一代</small></span><div class="bar-tr"><i class="f" style="width:86.0%"></i><b>17.2%</b></div></div><div class="bar-row"><span>居住正義</span><div class="bar-tr"><i class="f" style="width:18.5%"></i><b>3.7%</b></div></div><div class="bar-row"><span>文化、體育</span><div class="bar-tr"><i class="f" style="width:12.0%"></i><b>2.4%</b></div></div><div class="bar-row"><span>主權</span><div class="bar-tr"><i class="f" style="width:6.0%"></i><b>1.2%</b></div></div><div class="bar-row"><span>司法</span><div class="bar-tr"><i class="f" style="width:6.0%"></i><b>1.2%</b></div></div><div class="bar-row"><span>性別平權</span><div class="bar-tr"><i class="f" style="width:6.0%"></i><b>1.2%</b></div></div></figure>
+<p class="txt-p rv">比較同為雙北市議員參選人的男性，126人之中，僅有6人強調與兒少、婦幼、教育、家庭、下一代的相關政策，且多為較中性的「教育」政策，鮮有特別提及「為下一代打拼」此類理念的男性參選人。如臺北市士林、北投區市議員參選人陳彥廷喊出「救教育，挺教師」，其語言使用目的為凸顯自身學經歷背景、展現自身教育程度與社經地位，並非如女性參選人，是為展現母性角色對下一代的關懷。</p>
+<p class="txt-p rv">相較於母職、兒少、教育及下一代等議題，女性參選人在其他公共政策領域的訴求則呈現較為分散的現象。例如社會福利、司法、文化、交通、居住正義、性別平等及勞工權益等社會議題，皆分別僅有1至2位參選人會在競選標語中明確提及，並無顯著趨勢。</p>
+<p class="txt-p rv">這顯示了女性參選人的政策關注，並非僅限於傳統與女性角色連結的家庭、兒少及照顧議題，也涵蓋城市治理、社會正義、公共建設及勞動權益等不同面向。然而，從文宣呈現上來看，這些議題尚未形成共同的主流訴求，而是依照個別候選人的背景、專業及關注方向，各自發展，例如臺北市中山、大同選區的市議員參選人李惠暄，以律師背景喊出「用法律保護 用教育守護」的口號，企圖以此強調其專業形象，然而此類策略在女性參選人當中，並不普遍。</p>
+</div></section>
+    <section class="txt-sec rainy" id="gender"><div class="txt-col">
+<h2 class="txt-h rv">是否強調性別</h2>
+<p class="txt-p txt-drop rv">就是否在競選文宣上強調自身性別的狀況分析，81位女性參選人中，有15位利用「議會新女力」、「咱新莊a查某囝」、「菜市場的女兒」等字眼，特別展示了其女性的身分，佔比近2成；而就男性參選人而言，全體候選人中，僅有2位提及男性身份，大約僅有1%的比例，相當懸殊。據此，可以看出女性參選人相較男性參選人，更常主動將性別身分納入個人形象的建構之中。文宣上用字的差異，反映出不同性別候選人，對於運用性別、社會角色與身分認同，建立選民連結的選擇。</p>
+<figure class="bar-fig rv"><figcaption>競選文宣強調自身性別的比例</figcaption><div class="bar-row"><span>女</span><div class="bar-tr"><i class="f" style="width:92.5%"></i><b>18.5%</b></div></div><div class="bar-row"><span>男</span><div class="bar-tr"><i class="m" style="width:7.5%"></i><b>1.5%</b></div></div></figure>
+<p class="txt-p rv">進一步觀察強調女性身份的15位參選人之文宣，分析語言策略與背後的目的、意識，可以發現她們使用的性別語言並非完全相同。</p>
+<p class="txt-p rv">如：「議會新女力」、「台灣新女力」、「民主之花 新女力」、「推薦妡女力」等。</p>
+<p class="txt-p rv">這類文宣直接將「女」與「力量」結合，不再只是單純宣告自己是女性，而是將女性身分包裝成一種具有行動力、影響力與政治參與能力的象徵。</p>
+<p class="txt-p rv">其中，「新女力」的「新」字也具有世代與改變的意涵，試圖將女性參政與政治革新、打破既有框架的形象連結起來。這樣的語言策略，可能是在回應傳統政治場域中男性較為主導的形象，藉由凸顯女性身分，建立不同於既有政治人物的辨識度。</p>
+<p class="txt-p rv">比較兩性在選戰上的策略，可以看見傳統政治文化的紋理，男性往往被視為較典型的政治人物形象，男性參選人不一定需要特別強調自己的性別，就能以個人能力、政治經歷、專業背景或地方服務作為主要訴求。相較之下，女性參選人除了必須展現問政能力與政治專業，有時也需要透過性別身分建立自身的辨識度。</p>
+<p class="txt-p rv">因此，「新女力」等語言的出現，可以理解為一種身分政治的展現：參選人不迴避自己的女性身分，反而將其轉化為政治參與的正面象徵，試圖讓女性身分成為一種可以被看見、被認同的政治資源；但另一方面，女性文宣中頻繁出現「女兒」、「媽媽」、「阿姨」等稱謂，也反映出女性政治人物仍可能受到傳統性別角色的影響。女性除了展現政治能力，也經常透過親屬關係、照顧者身分及情感連結來取得選民認同。</p>
+</div></section>
+    <section class="txt-sec" id="ending"><div class="txt-col">
+<h2 class="txt-h rv">結論</h2>
+<p class="txt-p rv">從競選文宣中，我們看見女性參選人運用不同的身分與語言，試圖讓選民認識自己。</p>
+<p class="txt-p rv">我們無法單憑文宣判斷每位候選人的真實想法，但這些文字至少讓我們看見，性別如何成為政治溝通的一部分，也讓社會對女性的期待，悄悄出現在選舉的街頭。</p>
+<p class="txt-p rv">平等，不是同質化、消弭每種性別的差異，而是每個人在公共參與的過程裡，都能自由選擇要遞出一張怎樣的名片。</p>
+<div class="coda rv"><p>希望有一天，女性不必因為是女性而被特別定義，也不必因為女性身分而被忽略。</p><p>她們有自己的名字、理念與政治主張，她們只因為自己，而被看見。</p></div></div></section>
   </main>
   <div class="progress" id="progress"></div>
+  <script src="data/site-data.js"></script>
   <script>
+    // 優先讀 JSON；file:// 或 fetch 被擋時改用 data/site-data.js 的備份
+    const loadJSON = async path => {
+      const backup = (window.SITE_DATA || {})[path];
+      if (location.protocol === 'file:' && backup) return backup;
+      try { const r = await fetch(path); if (!r.ok) throw new Error(`${path} ${r.status}`); return await r.json(); }
+      catch (e) { if (backup) return backup; throw e; }
+    };
     const $ = s => document.querySelector(s);
     const $$ = s => [...document.querySelectorAll(s)];
     const params = new URLSearchParams(location.search);
-    const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     const revealIO = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
@@ -348,11 +345,11 @@
     }, { passive: true });
 
     let candidatesP;
-    const candidates = () => candidatesP ||= fetch('photos/female_candidates_party/candidates.json').then(r => r.json());
+    const candidates = () => candidatesP ||= loadJSON('photos/female_candidates_party/candidates.json').then(l => l.filter(c => c.office === '議員'));
     const partyName = c => c.party === '無' ? '無黨籍' : c.party;
     const cityName = c => c.city.replace('臺', '台');
 
-    const DEPTH = { layers: [12, 10, 6, 4], fill: [.8, .62, .55, .5], front: [], seed: 7, start: 500, gap: 1500, stagger: 0, hold: 2000 };
+    const DEPTH = { layers: [12, 10, 6, 4], fill: [.8, .62, .55, .5], front: [], seed: 7, start: 500, gap: 1500, stagger: 0, hold: 2000 };   // 毫秒：開場延遲、層距、同層間距、最後一層到 SCROLL 出現
     let photos = [], byName = {}, depthData = null, depthW = 0;
 
     function seeded(seed) { let s = seed >>> 0 || 1; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
@@ -410,30 +407,49 @@
         stage.appendChild(d);
         tiles.push({ d, layer: it.layer });
       });
-      if (!animate) { tiles.forEach(t => t.d.classList.add('on')); wall.classList.add('done'); return; }
-      wall.classList.remove('done');
+      depthTiles = tiles; resetDepth();
+      if (!animate) { tiles.forEach(t => t.d.classList.add('on')); wall.classList.add('done'); depthPlayed = true; return; }
+      playDepth();
+    }
+
+    // 照片逐層出現；離開首頁時歸零，每次回來重播
+    let depthTiles = [], depthTimers = [], depthRun = 0, depthPlayed = false;
+    function resetDepth() {
+      depthRun++; depthTimers.forEach(clearTimeout); depthTimers = []; depthPlayed = false;
+      depthTiles.forEach(t => t.d.classList.remove('on')); $('#depthWall').classList.remove('done');
+    }
+    function playDepth() {
+      if (depthPlayed || !depthTiles.length) return;
+      depthPlayed = true;
+      const wall = $('#depthWall'), run = depthRun; wall.classList.remove('static');
       const imgs = [...wall.querySelectorAll('img')];
       const loaded = Promise.all(imgs.map(img => img.complete ? 0 : new Promise(r => { img.onload = img.onerror = r; })));
       Promise.race([loaded, new Promise(r => setTimeout(r, 3000))]).then(() => {
+        if (run !== depthRun) return;
         let end = 0;
-        [1, 2, 3, 4].forEach((L, li) => tiles.filter(t => t.layer === L).forEach((t, j) => {
+        [1, 2, 3, 4].forEach((L, li) => depthTiles.filter(t => t.layer === L).forEach((t, j) => {
           const at = DEPTH.start + li * DEPTH.gap + j * DEPTH.stagger; end = Math.max(end, at);
-          setTimeout(() => t.d.classList.add('on'), at);
+          depthTimers.push(setTimeout(() => t.d.classList.add('on'), at));
         }));
-        setTimeout(() => { wall.classList.add('done'); }, end + DEPTH.hold);
+        depthTimers.push(setTimeout(() => wall.classList.add('done'), end + DEPTH.hold));
       });
     }
+    new IntersectionObserver(es => {
+      const e = es[es.length - 1];
+      if (!e.isIntersecting) resetDepth(); else if (e.intersectionRatio >= .4) playDepth();
+    }, { threshold: [0, .4] }).observe($('#hero'));
+
     addEventListener('resize', () => {
       if (!photos.length || innerWidth === depthW) return;
       clearTimeout(window._dt); window._dt = setTimeout(() => { depthW = innerWidth; renderDepth(false); }, 250);
     });
 
     (async function initHero() {
-      try { photos = await (await fetch('photos/photos.json')).json(); } catch (e) { return; }
+      try { photos = await loadJSON('photos/photos.json'); } catch (e) { return; }
       photos.forEach(p => byName[p.name] = p);
-      try { const r = await fetch('photos/depth.json'); if (r.ok) depthData = await r.json(); } catch (e) {}
+      try { depthData = await loadJSON('photos/depth.json'); } catch (e) {}
       depthW = innerWidth;
-      renderDepth(!REDUCED);
+      renderDepth(true);   // 減少動態效果時仍逐層出現，只淡入、不位移（見 CSS）
     })();
 
     (function heroQuotes() {
@@ -450,163 +466,43 @@
       addEventListener('scroll', check, { passive: true }); addEventListener('resize', check); check();
     })();
 
+    /* 看板主色調：整面彩色人頭牆 → 粉色保留原色、其他轉黑白 → 文字分析 */
     (function headWall() {
-      const sec = $('#heads'), world = $('#hwWorld'); if (!sec || !world) return;
-      const card = sec.querySelector('.hw-card'), dim = sec.querySelector('.hw-dim');
-      const R = 296 / 240;
-      const SHRINK = .42;
-      const FOCUS = 'taipei_04_12.jpg';
-      const FOCUS_H = .3;
-      const ZOOM_LEN = 1, DIM_LEN = .6, DIM = .75;
-      const SHOW = .55;
-      const HOLD = .3;
-      const SLOW = .8;
-      const PAN = { light: .5, move: 1, show: SHOW, dark: .6 };
-      const CAMPAIGN = { 'taipei_04_12.jpg': '#EFA3BE', 'taipei_06_15.jpg': '#C8283C', 'taipei_01_16.jpg': '#E2697A' };
-      const pans = [...sec.querySelectorAll('.hw-pan')];
-      const items = [...sec.querySelectorAll('.hw-more-item')];
-      const chain = [FOCUS, ...pans.map(el => el.dataset.focus)];
-      const rnd = seeded(11);
+      const wall = $('#hwWall'), world = $('#hwWorld'); if (!wall || !world) return;
+      const R = 296 / 240, PINK = '粉', START = .8, LEN = 1.4;   // 停留 .8 個畫面後開始，歷時 1.4 個畫面
+      const rnd = seeded(11), clamp01 = x => Math.max(0, Math.min(1, x));
       const ease = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
-      const clamp01 = x => Math.max(0, Math.min(1, x));
-      let list = [], imgs = [], grid = [], tags = {}, alts = {};
-      let cam = null, goal = null, goalDim = 0, curDim = 0, raf = 0;
-
-      function layoutGrid(W, H) {
-        const n = list.length, g = 4;
-        let best = null;
-        for (let cols = 6; cols <= 30; cols++) {
-          const w = (W - g * (cols + 1)) / cols, rows = Math.ceil(n / cols), h = rows * (w * R + g) + g;
-          if (h <= H && (!best || w > best.w)) best = { cols, w, rows };
-        }
-        if (!best) best = { cols: 30, w: (W - 31 * g) / 30, rows: Math.ceil(n / 30) };
-        const { cols, w, rows } = best, x0 = (W - (cols * w + (cols - 1) * g)) / 2, y0 = (H - (rows * (w * R + g) - g)) / 2;
-        const order = list.map((_, i) => i).sort(() => rnd() - .5);
-        chain.forEach((f, i) => {
-          const ci = list.findIndex(c => c.file === f); if (ci < 0) return;
-          const n = chain.length, col = Math.round((.2 + .6 * (n > 1 ? i / (n - 1) : .5)) * (cols - 1));
-          const row = Math.min(rows - 1, Math.round((i % 2 ? .68 : .3) * (rows - 1)));
-          const cell = Math.min(row * cols + col, list.length - 1), from = order.indexOf(ci);
-          [order[from], order[cell]] = [order[cell], order[from]];
-        });
-        const pos = [];
-        order.forEach((ci, k) => pos[ci] = { x: x0 + (k % cols) * (w + g), y: y0 + Math.floor(k / cols) * (w * R + g), w });
-        return pos;
-      }
+      let list = [], imgs = [], order = [];
 
       function layout() {
-        const st = sec.querySelector('.hw-stage'), W = st.clientWidth, H = st.clientHeight;
-        grid = layoutGrid(W, H);
-        imgs.forEach((im, i) => { const p = grid[i]; im.style.transform = `translate(${p.x}px, ${p.y}px)`; im.style.width = p.w + 'px'; });
-        const L = Math.min(...grid.map(p => p.x)), T = Math.min(...grid.map(p => p.y));
-        const Rt = Math.max(...grid.map(p => p.x + p.w)), B = Math.max(...grid.map(p => p.y + p.w * R)), k = SHRINK;
-        card.style.width = (Rt - L) * k + 'px'; card.style.height = (B - T) * k + 'px';
-        card.style.marginLeft = (W / 2 * (1 - k) + L * k) + 'px';
-        card.dataset.stop = H / 2 * (1 - k) + T * k;
-        sec.querySelector('.hw-tail').style.height = (B - T) * k + H * (ZOOM_LEN + SHOW + DIM_LEN + HOLD) + 'px';
-        const tot = PAN.light + PAN.move + PAN.show + PAN.dark;
-        pans.forEach(el => el.style.height = (tot + HOLD + 1) * H + 'px');
-        items.forEach(el => {
-          if (el.dataset.mb0 === undefined) el.dataset.mb0 = parseFloat(getComputedStyle(el).marginBottom) || 0;
-          el.style.marginBottom = (+el.dataset.mb0 + (1 - SLOW) * (el.offsetHeight + H) / SLOW) + 'px';
-        });
-        imgs.forEach((im, i) => { const c = CAMPAIGN[list[i].file]; if (c) im.style.setProperty('--frame', c); });
-        let who = FOCUS;
-        sec.querySelectorAll('.hw-more > *').forEach(el => {
-          if (el.classList.contains('hw-pan')) who = el.dataset.focus;
-          else if (CAMPAIGN[who]) el.style.setProperty('--frame', CAMPAIGN[who]);
-        });
-        world.querySelectorAll('.hw-tag, .hw-alt').forEach(t => t.remove()); tags = {}; alts = {};
-        chain.forEach(f => {
-          const i = list.findIndex(c => c.file === f), p = grid[i]; if (!p || tags[f]) return;
-          const c = list[i], z = H * FOCUS_H / (p.w * R), t = document.createElement('div');
-          t.className = 'hw-tag'; t.style.fontSize = 14 / z + 'px';
-          if (CAMPAIGN[f]) t.style.setProperty('--frame', CAMPAIGN[f]);
-          t.innerHTML = `${c.name}<small>${partyName(c)}・${cityName(c)}第 ${c.district} 選區</small>`;
-          t.style.transform = `translate(${p.x}px, ${p.y + p.w * R + 6 / z}px)`;
-          world.appendChild(t); tags[f] = t;
-          const alt = document.createElement('img');
-          alt.className = 'hw-alt'; alt.alt = ''; alt.src = `photos/heads_campaign/${f.replace('.jpg', '.webp')}`;
-          alt.onerror = () => { alt.remove(); delete alts[f]; };
-          alt.style.transform = `translate(${p.x}px, ${p.y}px)`; alt.style.width = p.w + 'px';
-          if (CAMPAIGN[f]) alt.style.setProperty('--frame', CAMPAIGN[f]);
-          world.insertBefore(alt, t); alts[f] = alt;
+        const W = world.clientWidth, LH = 28, H = world.clientHeight - 2 * LH;
+        const n = list.length, g = W < 760 ? 5 : 12, SIDE = W < 760 ? 12 : 28; let best = null;
+        for (let cols = 5; cols <= 30; cols++) {
+          const rows = Math.ceil(n / cols), w = Math.min((W - 2 * SIDE - g * (cols - 1)) / cols, ((H - g * (rows - 1)) / rows) / R);
+          if (!best || w > best.w) best = { cols, rows, w };
+        }
+        const { cols, rows, w } = best, x0 = (W - cols * w - (cols - 1) * g) / 2, y0 = LH + (H - rows * w * R - (rows - 1) * g) / 2;
+        order.forEach((ci, k) => {
+          const im = imgs[ci]; im.style.width = w + 'px';
+          im.style.setProperty('--x', x0 + (k % cols) * (w + g) + 'px'); im.style.setProperty('--y', y0 + Math.floor(k / cols) * (w * R + g) + 'px');
         });
         onScroll();
       }
 
-      function focusCam(file, H) {
-        const p = grid[list.findIndex(c => c.file === file)]; if (!p) return null;
-        return { cx: p.x + p.w / 2, cy: p.y + p.w * R / 2, z: Math.log(H * FOCUS_H / (p.w * R)) };
-      }
-
-      function slowItems() {
-        const H = innerHeight;
-        items.forEach(el => {
-          const top = el.getBoundingClientRect().top - (el._dy || 0);
-          el._dy = Math.max(0, (1 - SLOW) * (H - top));
-          el.style.transform = el._dy ? `translateY(${el._dy.toFixed(1)}px)` : '';
-        });
-      }
-
       function onScroll() {
-        slowItems();
-        const W = world.clientWidth, H = world.clientHeight;
-        const stepTop = card.parentElement.getBoundingClientRect().top, stop = +card.dataset.stop || 0;
-        const k = 1 - (1 - SHRINK) * ease(clamp01((H - stepTop) / (H - stop)));
-        let g = { cx: W / 2, cy: H / 2, z: Math.log(k) };
-        const cardH = card.getBoundingClientRect().height, A = focusCam(FOCUS, H);
-        const u = ease(clamp01((-cardH - stepTop) / (H * ZOOM_LEN)));
-        if (A && u > 0) g = { cx: W / 2 + (A.cx - W / 2) * u, cy: H / 2 + (A.cy - H / 2) * u, z: Math.log(SHRINK) + (A.z - Math.log(SHRINK)) * u };
-        let hl = { [FOCUS]: clamp01((u - .6) / .4) };
-        let d = DIM * clamp01((-cardH - stepTop - H * (ZOOM_LEN + SHOW)) / (H * DIM_LEN));
-        let from = FOCUS;
-        pans.forEach(el => {
-          const to = el.dataset.focus, t = -el.getBoundingClientRect().top / H;
-          if (t > 0) {
-            const a = focusCam(from, H), b = focusCam(to, H);
-            if (a && b) {
-              const m = ease(clamp01((t - PAN.light) / PAN.move));
-              const dist = Math.hypot(b.cx - a.cx, b.cy - a.cy);
-              const zFit = Math.log(Math.min(W, H) * .9 / (dist + 1));
-              const dip = Math.min(.35, Math.max(.12, (Math.min(a.z, b.z) - zFit) * .5));
-              g = { cx: a.cx + (b.cx - a.cx) * m, cy: a.cy + (b.cy - a.cy) * m, z: a.z + (b.z - a.z) * m - dip * Math.sin(Math.PI * m) };
-              const lit = clamp01(t / PAN.light), drk = clamp01((t - PAN.light - PAN.move - PAN.show) / PAN.dark);
-              hl = { [from]: 1 - clamp01(m / .35), [to]: clamp01((m - .65) / .35) };
-              d = DIM * (1 - lit + drk);
-            }
-          }
-          from = to;
-        });
-        goal = g; goalDim = d;
-        world.style.setProperty('--spot', Math.max(0, ...Object.values(hl)).toFixed(3));
-        imgs.forEach((im, i) => im.style.setProperty('--hl', (hl[list[i].file] || 0).toFixed(3)));
-        Object.entries(tags).forEach(([f, t]) => t.style.opacity = (hl[f] || 0).toFixed(3));
-        Object.entries(alts).forEach(([f, a]) => a.style.opacity = (hl[f] || 0).toFixed(3));
-        if (!cam) { cam = { ...g }; curDim = d; }
-        if (!raf) raf = requestAnimationFrame(tick);
-      }
-
-      function tick() {
-        raf = 0; if (!goal) return;
-        const W = world.clientWidth, H = world.clientHeight, f = .14;
-        cam.cx += (goal.cx - cam.cx) * f; cam.cy += (goal.cy - cam.cy) * f; cam.z += (goal.z - cam.z) * f;
-        curDim += (goalDim - curDim) * f;
-        const sc = Math.exp(cam.z);
-        world.style.transform = `translate(${W / 2 - cam.cx * sc}px, ${H / 2 - cam.cy * sc}px) scale(${sc})`;
-        dim.style.opacity = curDim.toFixed(3);
-        const left = Math.abs(goal.cx - cam.cx) + Math.abs(goal.cy - cam.cy) + Math.abs(goal.z - cam.z) * 100 + Math.abs(goalDim - curDim) * 100;
-        if (left > .05) raf = requestAnimationFrame(tick);
+        const r = wall.getBoundingClientRect(), H = innerHeight; if (r.top > H || r.bottom < 0) return;
+        const t = ease(clamp01((-r.top / H - START) / LEN)).toFixed(3);
+        imgs.forEach((im, i) => { if (list[i].visual !== PINK) im.style.setProperty('--off', t); });
       }
 
       candidates().then(d => {
-        list = d;
+        list = d; order = list.map((_, i) => i).sort(() => rnd() - .5);
         imgs = list.map(c => {
           const im = document.createElement('img');
           im.src = `photos/heads/${c.file.replace('.jpg', '.webp')}`; im.alt = ''; im.title = `${c.name}｜${c.city}${c.office}`;
           world.appendChild(im); return im;
         });
-        layout();
+        layout(); document.fonts.ready.then(layout);
         addEventListener('scroll', onScroll, { passive: true });
         let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(layout, 200); });
       }).catch(() => {});
@@ -614,37 +510,116 @@
 
     (function floatingNames() {
       const sec = $('#names'), field = $('#namesField'), box = $('#nmBox'), tabs = $('#nmTabs'); if (!sec || !field) return;
-      const NAME_COLORS = ['#f4a6c6', '#b98ad8', '#8fd0f0', '#8fd9a0'];
-      const COLOR_NAMES = { '#f4a6c6': '粉紅', '#b98ad8': '紫', '#8fd0f0': '淺藍', '#8fd9a0': '綠' };
-      const NAME_TINT = 1;
+      // 宣傳標語：女性候選人彙整表，鍵為照片檔名（縣市_選區_號次），同名者不會混淆
+      const SLOGANS = {
+        taipei_01_01: ["看得到 找得到 做得到"],
+        taipei_01_02: ["士北向前，杏福同行"],
+        taipei_01_03: ["for you forever 事事有潔"],
+        taipei_01_04: ["慈續服務，最貼心"],
+        taipei_01_07: ["第一次參選 服務第八年", "你看我長大 換我守護你", "八年服務資歷 社福即戰力"],
+        taipei_01_13: ["市政玲距離"],
+        taipei_01_16: ["台北有姐 服務有解", "瑩向新未來 下一代更有解"],
+        taipei_01_19: ["議會新女力 問政即戰力", "行動i鳳 為你挺身而出"],
+        taipei_02_01: ["牛奶阿姨 創造讓孩子幸福的世界"],
+        taipei_02_02: ["內湖南港 面貌更新", "港湖加游 越來越好"],
+        taipei_02_08: ["和你站同邊"],
+        taipei_02_11: ["監督有力 堅定女力", "雲林女兒 小英栽培 清大碩士"],
+        taipei_02_13: ["送醫師 進議會", "用欣守護下一岱"],
+        taipei_03_01: ["讓你超有感"],
+        taipei_03_03: ["真 勤 快"],
+        taipei_03_10: ["挺認真的"],
+        taipei_03_12: ["唯一璇擇"],
+        taipei_04_01: ["葳您發聲"],
+        taipei_04_02: ["台灣優先 麗香向前", "反霸凌 正義向前"],
+        taipei_04_06: ["用法律保護 用教育守護"],
+        taipei_04_08: ["我是林珍羽 我們零距離"],
+        taipei_04_10: ["問政有芳 邁向前方"],
+        taipei_04_12: ["拚連任 繼續服務", "在地ㄟ 議員"],
+        taipei_05_04: ["堅持四年 怡直都在"],
+        taipei_05_06: ["馬上有改變 年輕有戰力"],
+        taipei_05_08: ["中正萬華，一起更好"],
+        taipei_05_12: ["菜市場的女兒，謝謝您！", "茶碗臻姊姊"],
+        taipei_05_14: ["最資深的新人"],
+        taipei_06_03: ["推動市政，葳民發聲"],
+        taipei_06_05: ["俠女仁心，有萬欣，您安心"],
+        taipei_06_10: ["肯定，堅定支持，真速配"],
+        taipei_06_15: ["堅定支持，挺好的"],
+        taipei_06_17: ["敢揭弊，有擔當，行動捍衛教育現場"],
+        taipei_06_18: ["推薦妡女力", "小妡妡", "國際視野台北實現"],
+        taipei_07_01: ["台北原民薇一選擇！"],
+        taipei_08_03: ["年輕前行"],
+        newtaipei_01_03: ["會做事・最實在"],
+        newtaipei_01_05: ["用心服務、誠懇做事", "傾聽基層 深耕服務", "真誠用心 回饋鄉里"],
+        newtaipei_02_02: ["台灣新女力 選擇戴翎育"],
+        newtaipei_02_05: ["有事找佩呈", "萬事皆可呈"],
+        newtaipei_02_06: ["5G蔡淑君 服務快又新", "雞婆｜機動｜積極｜績效｜機智"],
+        newtaipei_03_03: ["新莊服務玲", "顏色放兩旁，鄉親擺中央", "主動、積極、靈活"],
+        newtaipei_03_06: ["新莊 好上加好", "教育文化母語體育平權", "新莊新萱言", "客家後生煞猛打拼"],
+        newtaipei_03_09: ["陳岱吟 帶你贏"],
+        newtaipei_03_10: ["咱新莊a查某囝", "新莊新選擇 宇你同行"],
+        newtaipei_04_01: ["桂蘭用心 父母安心 孩子放心"],
+        newtaipei_04_02: ["執得選擇"],
+        newtaipei_04_07: ["三蘆好萍 最佳選擇"],
+        newtaipei_04_10: ["心若美 看什麼多美"],
+        newtaipei_04_13: ["教育專業 法律背景"],
+        newtaipei_04_15: ["三蘆顏選 實在有料"],
+        newtaipei_04_16: ["三蘆的女兒 三個孩子的媽媽", "為了孩子挺身衝 一路為你拼到底"],
+        newtaipei_05_02: ["板橋有依 山田摩衣"],
+        newtaipei_05_03: ["最有溫度 行動守護"],
+        newtaipei_05_04: ["最真實的聲音，最勇敢的發聲。 我們一起讓城市更好"],
+        newtaipei_05_06: ["板橋及時宇"],
+        newtaipei_05_07: ["搶救教育關鍵一席"],
+        newtaipei_05_10: ["顧食安顧健康 呷您做伙 Good板橋"],
+        newtaipei_06_03: ["敢講 會做 拼服務"],
+        newtaipei_06_06: ["拚連任 繼續服務", "在地ㄟ議員"],
+        newtaipei_06_08: ["勤做事 愛家鄰"],
+        newtaipei_06_09: ["婦幼律師 為您發聲"],
+        newtaipei_07_01: ["用興就對了"],
+        newtaipei_08_06: ["民主之花 新女力"],
+        newtaipei_08_08: ["做就對了"],
+        newtaipei_08_12: ["素人參政 優質輕心"],
+        newtaipei_09_06: ["守護婦幼 教育優先"],
+        newtaipei_09_07: ["美人瑜媽媽", "與你一同守護家的方向"],
+        newtaipei_11_05: ["做事的人"],
+        newtaipei_11_06: ["挺美的"],
+        newtaipei_11_07: ["與民同行倢出用心"],
+        newtaipei_11_08: ["竹音在"],
+        newtaipei_12_03: ["妹力在新北 族人好幫手"],
+        newtaipei_12_05: ["捍衛原權 誰雨蓁鋒"],
+        newtaipei_13_01: ["族人的期待，放在心上 肩上的責任，我會扛起！", "不說大話、不表演、不作秀、只求踏實做事"],
+        newtaipei_13_03: ["珍愛為民 珍心為您"]
+      };
+      const VIS = ['粉', '藍', '紫', '綠', '藍綠', '紅', '黃', '黃綠', ''];   // 主視覺色，來源：女性候選人彙整表
+      const TXT = { 粉: '#e0568f', 藍: '#2f66bd', 紫: '#7d4fb0', 綠: '#2f8a3d', 藍綠: '#118a86', 紅: '#d0202c', 黃: '#b07d00', 黃綠: '#748c12' };   // 主視覺色加深，白底上仍看得清楚
       const SORT_SIZE = 20;
-      const PAD = 12;
+      const PAD = innerWidth < 760 ? 4 : 12;
       const BIG_PARTIES = ['民主進步黨', '中國國民黨', '台灣民眾黨'];
       const GROUPS = {
-        color: it => [NAME_COLORS.indexOf(it.col), COLOR_NAMES[it.col] || '白'],
+        color: it => [VIS.indexOf(it.c.visual), it.c.visual || '未蒐集到'],
         city: it => it.c.city === '臺北市' ? [0, '台北市'] : [1, '新北市'],
         party: it => { const i = BIG_PARTIES.indexOf(it.c.party); return i >= 0 ? [i, it.c.party] : it.c.party === '無' ? [3, '無黨籍'] : [4, '其他政黨']; }
       };
       const rnd = (a, b) => a + Math.random() * (b - a);
       const hit = (a, b) => a.x < b.x + b.w + PAD && b.x < a.x + a.w + PAD && a.y < b.y + b.h + PAD && b.y < a.y + a.h + PAD;
       const frozen = it => it.hover || it === boxFor;
-      let items = [], labs = [], mode = 'float', on = false, raf = 0, last = 0, block = null, boxFor = null;
+      let items = [], labs = [], mode = 'float', on = false, raf = 0, last = 0, block = null, boxFor = null, mix = 0, seen = false;
 
       candidates().then(list => {
         items = list.map(c => {
           const el = document.createElement('div'); el.className = 'nm'; el.textContent = c.name;
-          const depth = Math.random();
-          const col = Math.random() < NAME_TINT ? NAME_COLORS[Math.floor(Math.random() * NAME_COLORS.length)] : null;
-          el.style.fontSize = (14 + depth * 26).toFixed(1) + 'px';
-          el.style.opacity = (.25 + depth * .7).toFixed(2);
-          if (col) el.style.color = col;
+          const depth = Math.random(), SM = innerWidth < 760;
+          const col = c.visual ? c.visual_color : '#ffffff';
+          el.style.fontSize = (SM ? 12 + depth * 6 : 14 + depth * 26).toFixed(1) + 'px';
+          el.style.opacity = (.7 + depth * .3).toFixed(2);
+          el.style.setProperty('--vis', col); el.style.setProperty('--txt', TXT[c.visual] || '#6b6b73');
           field.appendChild(el);
           const sp = 8 + depth * 22, ang = rnd(0, Math.PI * 2);
-          return { el, c, col, fs: 14 + depth * 26, x: 0, y: 0, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, ph: rnd(0, 6.28), tt: 0, w: 0, h: 0, s: 1, tx: 0, ty: 0, ts: 1 };
+          return { el, c, col, fs: SM ? 12 + depth * 6 : 14 + depth * 26, x: 0, y: 0, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp, ph: rnd(0, 6.28), tt: 0, w: 0, h: 0, s: 1, tx: 0, ty: 0, ts: 1 };
         });
         measure(); scatter(); place();
-        new IntersectionObserver(es => { on = es[0].isIntersecting; if (on && !raf) { last = 0; raf = requestAnimationFrame(step); } }).observe(sec);
-        addEventListener('resize', () => { measure(); if (mode !== 'float') arrange(); });
+        document.fonts.ready.then(() => { measure(); if (mode === 'float') { scatter(); place(); } else arrange(); });   // 字型載入後字寬會變，重新排開
+        new IntersectionObserver(es => { on = es[es.length - 1].isIntersecting; if (on && seen && mode === 'float') { closeBox(); mix = 0; scatter(); place(); } if (on) seen = true; if (on && !raf) { last = 0; raf = requestAnimationFrame(step); } }).observe(sec);
+        let fw = field.clientWidth; addEventListener('resize', () => { measure(); if (mode !== 'float') arrange(); else if (field.clientWidth !== fw) { scatter(); place(); } fw = field.clientWidth; });
         tabs.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { closeBox(); setMode(b.dataset.mode); }));
         items.forEach(it => {
           it.el.addEventListener('click', e => { e.stopPropagation(); openBox(it); });
@@ -662,13 +637,14 @@
         box.style.setProperty('--acc', it.col || '#fff');
         box.querySelector('.nm-box-name').textContent = c.name;
         box.querySelector('.nm-box-meta').innerHTML = `${partyName(c)}<br>${cityName(c)}${c.office === '市長' ? '市長參選人' : '議員・第 ' + c.district + ' 選區'}`;
+        box.querySelector('.nm-box-slogan').innerHTML = (SLOGANS[c.file.replace('.jpg', '')] || []).map(s => `<p>「${s}」</p>`).join('') || '<p class="none">未蒐集到標語</p>';
         const f = field.getBoundingClientRect(), r = it.el.getBoundingClientRect();
         const bw = box.offsetWidth, bh = box.offsetHeight, W = f.width, H = f.height;
         let x = r.right - f.left + 14, y = r.top - f.top - 10;
         if (x + bw > W - 16) x = r.left - f.left - bw - 14;
         x = Math.max(16, Math.min(W - bw - 16, x)); y = Math.max(16, Math.min(H - bh - 16, y));
         box.style.left = x + 'px'; box.style.top = y + 'px';
-        box.classList.add('open'); box.setAttribute('aria-hidden', 'false'); boxFor = it;
+        box.classList.remove('open'); void box.offsetWidth; box.classList.add('open'); box.setAttribute('aria-hidden', 'false'); boxFor = it;
       }
       function closeBox() { box.classList.remove('open'); box.setAttribute('aria-hidden', 'true'); boxFor = null; }
 
@@ -676,7 +652,7 @@
         mode = m;
         tabs.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.mode === m));
         field.classList.toggle('sorted', m !== 'float');
-        if (m === 'float') { items.forEach(it => it.ts = 1); labs.forEach(l => l.classList.remove('show')); }
+        if (m === 'float') { remix(); labs.forEach(l => l.classList.remove('show')); }
         else arrange();
         if (on && !raf) { last = 0; raf = requestAnimationFrame(step); }
       }
@@ -687,15 +663,18 @@
         items.forEach(it => { const [k, label] = GROUPS[mode](it); (groups[k] ||= { label, list: [] }).list.push(it); });
         const gs = groups.filter(Boolean);
         gs.forEach(g => g.list.sort((a, b) => a.c.city.localeCompare(b.c.city) || (a.c.district || 0) - (b.c.district || 0) || a.c.number - b.c.number));
-        const M = Math.max(40, W * .06), GAP = 36, top = 120;
-        const colW = (W - 2 * M - GAP * (gs.length - 1)) / gs.length;
+        const SM = W < 760, M = SM ? 14 : Math.max(40, W * .06), GAP = SM ? 8 : gs.length > 6 ? 20 : 36, top = 120;
+        const room = W - 2 * M - GAP * (gs.length - 1), base = room / gs.length;
+        const mins = gs.map(g => SM ? Math.min(base, 46) : Math.min(base, g.label.length * 17 + 70));   // 至少放得下欄名與人數
+        const wt = gs.map(g => Math.max(0, g.list.length - 4) + .01), sum = wt.reduce((a, b) => a + b, 0), rest = room - mins.reduce((a, b) => a + b, 0);
+        const cols = gs.map((g, i) => mins[i] + rest * wt[i] / sum), xs = cols.map((_, i) => M + cols.slice(0, i).reduce((a, b) => a + b + GAP, 0));
         const flow = (g, size, cb) => {
-          let x = 0, y = 0;
+          const colW = cols[gs.indexOf(g)]; let x = 0, y = 0;
           g.list.forEach(it => {
             const w = it.w * size / it.fs;
-            if (x && x + w > colW) { x = 0; y += size * 1.8; }
+            if (x && x + w > colW) { x = 0; y += size * (SM ? 1.5 : 1.8); }
             if (cb) cb(it, x, y);
-            x += w + size * .8;
+            x += w + size * .95;
           });
           return y;
         };
@@ -704,10 +683,10 @@
         while (labs.length < gs.length) { const l = document.createElement('div'); l.className = 'nm-lab'; field.appendChild(l); labs.push(l); }
         labs.forEach((l, i) => l.classList.toggle('show', i < gs.length));
         gs.forEach((g, gi) => {
-          const x0 = M + gi * (colW + GAP), l = labs[gi];
-          l.innerHTML = `${g.label}<small>${g.list.length} 人</small>`;
+          const colW = cols[gi], x0 = xs[gi], l = labs[gi];
+          l.innerHTML = `${mode === 'color' ? `<i style="background:${g.list[0].c.visual_color}"></i>` : ''}${g.label}<small>${g.list.length} 人</small>`;
           l.style.width = colW + 'px'; l.style.transform = `translate(${x0}px, ${top}px)`;
-          flow(g, size, (it, x, y) => { it.ts = size / it.fs; it.tx = x0 + x; it.ty = top + 40 + y; });
+          flow(g, size, (it, x, y) => { it.ts = SM ? Math.min(size / it.fs, (colW + 4) / it.w) : size / it.fs; it.tx = x0 + x; it.ty = top + 40 + y; });
         });
       }
 
@@ -717,25 +696,51 @@
         items.forEach(it => { it.w = it.el.offsetWidth; it.h = it.el.offsetHeight; });
       }
 
+      // 回到飄浮：重新洗牌，從分類位置飛散到新的混色位置
+      function remix() {
+        const from = items.map(it => [it.x, it.y]);
+        scatter();
+        items.forEach((it, i) => { it.tx = it.x; it.ty = it.y; it.ts = 1; it.tt = 0; [it.x, it.y] = from[i]; });
+        mix = 1.6;
+      }
+
+      // 隨機散開，同色的名字盡量離遠，讓顏色混在一起
       function scatter() {
         const W = field.clientWidth, H = field.clientHeight, placed = [];
         [...items].sort((a, b) => b.w * b.h - a.w * a.h).forEach(it => {
-          let best = null, bestN = Infinity;
-          for (let k = 0; k < 300 && bestN; k++) {
+          let best = null, bestN = Infinity, bestD = -1, free = 0;
+          for (let k = 0; k < 300 && free < 16; k++) {
             const c = { x: Math.random() * (W - it.w), y: Math.random() * (H - it.h), w: it.w, h: it.h };
             const n = placed.reduce((s, p) => s + hit(c, p), 0) + (hit(c, block) ? 99 : 0);
-            if (n < bestN) { bestN = n; best = c; }
+            if (!n) free++;
+            if (n > bestN) continue;
+            const d = placed.reduce((m, p) => p.c.visual === it.c.visual ? Math.min(m, Math.hypot(p.x + p.w / 2 - c.x - c.w / 2, p.y + p.h / 2 - c.y - c.h / 2)) : m, 1e6);
+            if (n < bestN || d > bestD) { bestN = n; bestD = d; best = c; }
           }
           it.x = best.x; it.y = best.y; placed.push(it);
         });
+        for (let k = 0, moved = true; k < 400 && moved; k++) {   // 還有重疊就逐步推開
+          moved = false;
+          items.forEach(a => { if (hit(a, block)) { a.y = block.y + block.h + PAD + Math.random() * 4; moved = true; } });
+          for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+            const a = items[i], b = items[j]; if (!hit(a, b)) continue; moved = true;
+            const ox = Math.min(a.x + a.w, b.x + b.w) + PAD - Math.max(a.x, b.x), oy = Math.min(a.y + a.h, b.y + b.h) + PAD - Math.max(a.y, b.y);
+            if (ox < oy) { const d = a.x + a.w / 2 < b.x + b.w / 2 ? -1 : 1; a.x += d * ox / 2; b.x -= d * ox / 2; }
+            else { const d = a.y + a.h / 2 < b.y + b.h / 2 ? -1 : 1; a.y += d * oy / 2; b.y -= d * oy / 2; }
+          }
+          items.forEach(a => { a.x = Math.max(0, Math.min(W - a.w, a.x)); a.y = Math.max(0, Math.min(H - a.h, a.y)); });
+        }
       }
 
+      let PADH = 60;
+      const wrapH = () => { PADH = Math.max(...items.map(it => it.h)) + PAD; return field.clientHeight + PADH; };
+
       function place() {
-        const off = window.__nmOff || 0, FH = field.clientHeight;
+        const off = window.__nmOff || 0, P = wrapH();
         items.forEach(it => {
-          const wob = mode === 'float' ? Math.sin(it.tt / 1.6 + it.ph) * 4 : 0;
+          const wob = mode === 'float' ? Math.sin(it.tt / 1.6 + it.ph) * PAD / 3 : 0;
           let yy = it.y + wob;
-          if (off) { const P = FH + it.h; yy = ((yy + off + it.h) % P + P) % P - it.h; }
+          if (off) yy = ((yy + off + PADH) % P + P) % P - PADH;   // 全部名字用同一個循環高度，相對位置不變就不會互撞
           it.el.style.transform = `translate(${it.x.toFixed(1)}px, ${yy.toFixed(1)}px) scale(${it.s.toFixed(3)})`;
         });
       }
@@ -745,7 +750,8 @@
         const dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t;
         const W = field.clientWidth, H = field.clientHeight;
         const f = 1 - Math.pow(.02, dt);
-        if (mode !== 'float') {
+        if (mode !== 'float' || mix > 0) {
+          mix = mode === 'float' ? mix - dt : 0;
           items.forEach(it => { it.x += (it.tx - it.x) * f; it.y += (it.ty - it.y) * f; it.s += (it.ts - it.s) * f; });
           place(); raf = requestAnimationFrame(step); return;
         }
@@ -757,6 +763,11 @@
           if (it.x < 0) { it.x = 0; it.vx = Math.abs(it.vx); } else if (it.x > W - it.w) { it.x = W - it.w; it.vx = -Math.abs(it.vx); }
           if (it.y < 0) { it.y = 0; it.vy = Math.abs(it.vy); } else if (it.y > H - it.h) { it.y = H - it.h; it.vy = -Math.abs(it.vy); }
         });
+        const bal = window.__balRect;   // 氣球經過時，名字往旁邊讓開
+        if (bal) { const f0 = field.getBoundingClientRect(), P = wrapH(), bx = bal.x - f0.left, by = ((bal.y - f0.top - (window.__nmOff || 0) + bal.h) % P + P) % P - bal.h; items.forEach(a => {
+          const b = { x: bx, y: by, w: bal.w, h: bal.h }; if (frozen(a) || !hit(a, b)) return;
+          const l = a.x + a.w / 2 < b.x + b.w / 2; a.x += (l ? -1 : 1) * 3; a.vx = (l ? -1 : 1) * Math.abs(a.vx);
+        }); }
         items.forEach(a => {
           const b = block; if (!hit(a, b)) return;
           const l = a.x + a.w + PAD - b.x, r = b.x + b.w + PAD - a.x, u = a.y + a.h + PAD - b.y, d = b.y + b.h + PAD - a.y;
@@ -800,7 +811,7 @@
       const hideTip = () => tip.classList.remove('on');
       const hover = (node, html) => { node.addEventListener('mousemove', ev => showTip(html, ev)); node.addEventListener('mouseleave', hideTip); };
 
-      const F = '#a3267f', M = '#4a4a4a', FM = ['女', '男'];
+      const F = '#d63a7c', M = '#0b0b10', FM = ['女', '男'];
       const fmLegend = id => { $(id).innerHTML = [F, M].map((c, i) => `<span><i style="background:${c}"></i>${FM[i]}</span>`).join(''); };
       const pct = (f, n) => (Math.round(f / n * 1000) / 10).toFixed(1).replace(/\.0$/, '') + '%';
       const fmTip = (n, f, m) => `<b>${n}</b><br><i style="background:${F}"></i>女　${f} 人<br><i style="background:${M}"></i>男　${m} 人<br>女性比例　${pct(f, f + m)}`;
@@ -820,7 +831,7 @@
 
       (function city() {
         fmLegend('#cityLegend');
-        const f = 81, m = 127, W = 1000, BW = W, h = 60, T1 = 66, T2 = 146, h2 = 30;
+        const f = 81, m = 126, W = 1000, BW = W, h = 60, T1 = 66, T2 = 146, h2 = 30;
         const tipF = '<b>女</b><br>臺北　38 人<br>新北　43 人', tipM = '<b>男</b><br>臺北　59 人<br>新北　68 人';
         const P = [['民進黨', 31, 31], ['國民黨', 23, 47], ['無黨籍', 11, 27], ['其他小黨', 9, 16], ['民眾黨', 7, 6]];
         const TINT = ['#2e9e4f', '#3c64c8', '#7a7a7a', '#c08a3e', '#29b6b6'];
@@ -844,17 +855,7 @@
           x += w;
         });
         // 水彩效果
-        s.insertAdjacentHTML('afterbegin', `<defs><filter id="barWc" x="-2%" y="-20%" width="104%" height="140%" color-interpolation-filters="sRGB">
-          <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="1" seed="6" result="warp"/>
-          <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.5" xChannelSelector="R" yChannelSelector="G" result="shape"/>
-          <feTurbulence type="fractalNoise" baseFrequency=".018 .05" numOctaves="4" seed="11" result="blot"/>
-          <feColorMatrix in="blot" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .8 0 0 0 -.4" result="blotA"/>
-          <feComposite in="blotA" in2="shape" operator="in" result="blotIn"/>
-          <feBlend in="blotIn" in2="shape" mode="screen" result="wash"/>
-          <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="grain"/>
-          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 .2  0 0 0 0 .15  0 0 0 0 .15  0 0 0 -.6 .36" result="grainA"/>
-          <feComposite in="grainA" in2="shape" operator="in" result="grainIn"/>
-          <feBlend in="grainIn" in2="wash" mode="multiply"/></filter></defs>`);
+        s.insertAdjacentHTML('afterbegin', `<defs><filter id="barWc" x="-2%" y="-20%" width="104%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs>`);
         s.querySelectorAll('g.grow').forEach(g => g.setAttribute('filter', 'url(#barWc)'));
       })();
 
@@ -866,7 +867,7 @@
       const link = (node, c) => { node.dataset.d = c; node.addEventListener('mouseenter', () => hl(c)); node.addEventListener('mouseleave', () => hl(null)); };
 
       (function map() {
-        const AVG = 81 / 208 * 100;
+        const AVG = 81 / 207 * 100;
         const BINS = [[-1, 30, '#86c6cc', '≤ 30%'], [30, 35, '#a3c98b', '≤ 35%'], [35, 40, '#f0d37e', '≤ 40%'], [40, 50, '#eda76d', '≤ 50%'], [50, 101, '#de7f7c', '> 50%']];
         const col = v => { v = Math.round(v * 10) / 10; return BINS.find(b => v > b[0] && v <= b[1])[2]; };
         $('#mapScale').innerHTML = '<p style="margin:0 0 8px;color:#ddd;font-size:13px">女性候選人比例<br><small style="color:#888">雙北平均 ' + AVG.toFixed(1) + '%</small></p>' + BINS.slice().reverse().map(b => `<div><i style="background:${b[2]}"></i>${b[3]}</div>`).join('');
@@ -874,19 +875,9 @@
         const val = c => { const [, , f, m] = by[c]; return f / (f + m) * 100; };
         $('#mapInd').innerHTML = ['北7', '北8', '新12', '新13'].map(c => `<div class="map-tile${val(c) <= 100.05 ? ' lt' : ''}" data-k="${c}" style="background:${col(val(c))}"><b>${Math.round(val(c))}%</b><span>${c} ${by[c][1]}</span></div>`).join('');
         $$('#mapInd .map-tile').forEach(t => { const c = t.dataset.k, [, n, f, m] = by[c]; link(t, c); hover(t, fmTip(`${c} ${n}`, f, m)); });
-        fetch('data/shuangbei-map.json').then(r => r.json()).then(M => {
+        loadJSON('data/shuangbei-map.json').then(M => {
           const s = svg($('#chMap'), M.w, M.h);
-          s.insertAdjacentHTML('beforeend', `<defs><filter id="mapWc" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
-            <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="4" result="warp"/>
-            <feDisplacementMap in="SourceGraphic" in2="warp" scale="4" xChannelSelector="R" yChannelSelector="G" result="shape"/>
-            <feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="9" result="blot"/>
-            <feColorMatrix in="blot" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  1.1 0 0 0 -.48" result="blotA"/>
-            <feComposite in="blotA" in2="shape" operator="in" result="blotIn"/>
-            <feBlend in="blotIn" in2="shape" mode="screen" result="wash"/>
-            <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="2" result="grain"/>
-            <feColorMatrix in="grain" type="matrix" values="0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .2  0 0 0 -.7 .42" result="grainA"/>
-            <feComposite in="grainA" in2="shape" operator="in" result="grainIn"/>
-            <feBlend in="grainIn" in2="wash" mode="multiply"/></filter></defs>`);
+          s.insertAdjacentHTML('beforeend', `<defs><filter id="mapWc" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="4" result="w"/><feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter></defs>`);
           const wcG = el('g', { filter: 'url(#mapWc)' }, s);
           const keys = Object.keys(M.d);
           keys.forEach((c, i) => {
@@ -906,7 +897,7 @@
             el('path', { class: 'mp-ring', d: M.d[c].edge }, g);
             requestAnimationFrame(() => g.classList.add('on'));
           };
-          const SMALL = { '新7': [22, 34, 1], '新6': [-6, 8], '北5': [-4, 0], '北4': [0, -2], '北3': [6, 0] };
+          const SMALL = { '新7': [44, 62, 1], '新6': [-2, 10], '北5': [-5, 0], '北4': [0, -5], '北3': [2, 7], '北2': [9, -10], '北6': [2, 8], '新3': [-9, -5], '新5': [0, 6], '新4': [-2, -3] };
           keys.forEach(c => {
             const [x, y] = M.d[c].c, [dx, dy, ld] = SMALL[c] || [0, 0];
             if (ld) { el('line', { x1: x, y1: y, x2: x + dx, y2: y + dy - 16, stroke: '#3d0c2f', 'stroke-width': .8, 'pointer-events': 'none' }, s); el('circle', { cx: x, cy: y, r: 1.8, fill: '#3d0c2f', 'pointer-events': 'none' }, s); }
@@ -919,35 +910,6 @@
 
       const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .25 });
       sec.querySelectorAll('.info-fig').forEach(f => io.observe(f));
-    })();
-
-    (function photoWall() {
-      const box = $('#photoWall'); if (!box) return;
-      const SHADES = ['#a3267f', '#8e1f70', '#b8408f', '#7a1a60', '#c25a9d', '#6b2a8a', '#8d4bb0', '#5c1047'];
-      let seed = 23; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-      const pick = a => a[Math.floor(rnd() * a.length)];
-      const COLS = 11, GAP = .22, STEP = .42, F = [];
-      let x = 0;
-      for (let i = 0; i < COLS; i++) {
-        const cw = 1.5 + rnd() * 1.3, n = 2 + Math.floor(rnd() * 2.6), fr = [];
-        for (let k = 0; k < n; k++) {
-          const w = cw * (.82 + rnd() * .18), h = w * pick([.75, 1, 1.25, 1.35, .8]);
-          fr.push({ w, h });
-        }
-        const tot = fr.reduce((a, f) => a + f.h, 0) + GAP * (n - 1);
-        let y = (COLS - 1 - i) * STEP - tot / 2 + (rnd() - .5) * .6;
-        fr.forEach(f => { F.push({ x: x + (cw - f.w) * rnd(), y, w: f.w, h: f.h, c: pick(SHADES) }); y += f.h + GAP; });
-        x += cw + GAP;
-      }
-      const minY = Math.min(...F.map(f => f.y)), maxY = Math.max(...F.map(f => f.y + f.h)), W = x - GAP, H = maxY - minY;
-      box.style.aspectRatio = `${W} / ${H}`;
-      F.forEach((f, i) => {
-        const d = document.createElement('div'); d.className = 'wall-f';
-        Object.assign(d.style, { left: f.x / W * 100 + '%', top: (f.y - minY) / H * 100 + '%', width: f.w / W * 100 + '%', height: f.h / H * 100 + '%', background: f.c, transitionDelay: (i * .025) + 's' });
-        box.appendChild(d);
-      });
-      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { box.classList.add('in'); io.disconnect(); } }), { threshold: .15 });
-      io.observe(box);
     })();
 
     (function sectionHold() {
@@ -985,6 +947,7 @@
       })).observe(document.body, { childList: true, subtree: true, characterData: true });
     }
   </script>
+<script src="roadside-signs.js"></script>
 <script src="roadtrip-journey.js"></script>
 </body>
 </html>
